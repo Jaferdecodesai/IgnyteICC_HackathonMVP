@@ -1,6 +1,6 @@
 # Submission handoff — not yet submitted
 
-Team information provided: **Jafer Mohammed — Founder & CEO, AqionLabs; Sumayya — Chief of Marketing**. Confirm the required female contributor, full name for Sumayya if the form requires it, and each participant’s registration before entry. Do not select the all-female category without eligibility.
+Team information provided: **Jafer Mohammed — Founder & CEO, Aqionlabs.ai; Sumaiyya Sulaiman — Marketing Head**. Confirm the required female contributor and each participant’s registration before entry. Do not select the all-female category without eligibility.
 
 ## Submission deliverables
 
@@ -11,7 +11,7 @@ See `README.md`, pitch PDF, summary PDF, source files, narrated demo and evidenc
 1. Sign in to the registered Ignyte account and verify the live deadline/cutoff timezone, allowed track and upload limits. User-provided deadline is 5 October 2026; no exact cutoff time was supplied.
 2. Confirm team eligibility, actual roles/contributions and registration. Use one entry only. No partnership or women-led status is claimed.
 3. Review wording and demo; obtain fluent review before presenting Arabic/Hindi as production-ready.
-4. Use the versioned judge-accessible video URL https://boundary.aqionlabs.com/Boundary-Demo.mp4?v=20261005b for `Boundary-Demo.mp4`. Confirm the portal accepts this hosting choice under the competition’s external-sharing restriction; ask the organizer if the required video URL and restriction conflict.
+4. Use the versioned judge-accessible video URL https://boundary.aqionlabs.com/Boundary-Demo.mp4?v=20261005c for `Boundary-Demo.mp4`. Confirm the portal accepts this hosting choice under the competition’s external-sharing restriction; ask the organizer if the required video URL and restriction conflict.
 5. Upload the five-slide pitch and provide the video URL in the required field. A one-page summary is also supplied. If only one file is accepted, the five-slide pitch includes the solution summary on slide 1. Do not append pages beyond the five-slide limit.
 6. Review rules/licence/eligibility, then personally authorize final submission and verify the receipt. Nothing has been submitted by this agent.
 
@@ -21,4 +21,4 @@ The original request mentioned an attached Canvas, but no ICC Canvas source was 
 
 ## Software and rights inventory
 
-Application: Python standard library (PSF licence), SQLite (public domain), browser platform APIs. No paid service needed. Build-only tooling uses ReportLab, Pillow, ffmpeg, macOS speech synthesis and bundled open fonts; these tools are not shipped in the source package. Source font licence notices are in the installed canvas-design font directory. Before commercial redistribution, audit all tooling/assets and confirm permitted font/voice use. No third-party logos, athlete photographs, footage or proprietary sports feeds are included. This inventory is not legal advice or a legal ownership determination.
+Application: Python standard library (PSF licence), SQLite (public domain), browser platform APIs. No paid service needed. Build-only tooling uses ReportLab, Pillow, ffmpeg, the user-supplied ElevenLabs narration and bundled open fonts; these tools are not shipped in the source package. Source font licence notices are in the installed canvas-design font directory. Before commercial redistribution, audit all tooling/assets and confirm permitted font/voice use. No third-party logos, athlete photographs, footage or proprietary sports feeds are included. This inventory is not legal advice or a legal ownership determination.

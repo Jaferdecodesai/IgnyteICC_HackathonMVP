@@ -1,6 +1,6 @@
 # Boundary — narrated prototype walkthrough
 
-Target: under three minutes. The accompanying MP4 is a narrated sequence of actual public-prototype screenshots and two explanatory cards. It is not a live screen recording or live model.
+Target: under three minutes. The 133.407-second MP4 uses the supplied `Boundary-Narration.mp3` and a narrated sequence of actual public-prototype screenshots and two explanatory cards. It is not a live screen recording or live model. The prose below is an editorial outline, not a word-for-word transcript of the supplied recording.
 
 ## Narration
 
@@ -16,7 +16,7 @@ In the fan view, a reader can choose to follow the athlete, learn a cricket term
 
 Permission is a hard gate. Turning it off withdraws approved stories from fan view and blocks future approval. Turning it back on does not revive old stories. The athlete's current permission must be checked again through a fresh draft.
 
-Our next step is a test with one women’s tournament. We invite an ICC or member-body editorial partner to define permitted scorecard access, athlete permission rules and the channel data used for comparison. Two editors would try Boundary alongside their current workflow. Together we would look at who receives coverage, how fans respond, story accuracy and editor time. If it helps, expand; if it does not, learn why. This is a proposed pilot, not an ICC partnership or a measured result. Jafer Mohammed is Founder and CEO of AqionLabs, and Sumayya is Chief of Marketing.
+Our next step is a test with one women’s tournament. We invite an ICC or member-body editorial partner to define permitted scorecard access, athlete permission rules and the channel data used for comparison. Two editors would try Boundary alongside their current workflow. Together we would look at who receives coverage, how fans respond, story accuracy and editor time. If it helps, expand; if it does not, learn why. This is a proposed pilot, not an ICC partnership or a measured result. Jafer Mohammed is Founder and CEO of Aqionlabs.ai, and Sumaiyya Sulaiman is Marketing Head.
 
 ## Live UI demonstration sequence if presenting
 

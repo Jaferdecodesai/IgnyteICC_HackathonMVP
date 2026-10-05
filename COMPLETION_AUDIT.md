@@ -10,8 +10,8 @@ Evidence snapshot: 5 October 2026, Asia/Dubai. This file distinguishes completed
 | Pitch no longer than five slides | Verified | `Boundary-Pitch.pdf`: exactly 5 pages |
 | Problem, solution and impact | Verified | Slides 1–2 and 5; one-page `Boundary-Summary.pdf` |
 | Prototype/demo evidence | Verified | Slides 3–4 and `Boundary-Demo.mp4` |
-| Video no longer than three minutes | Verified | 105.861 seconds; H.264 video and AAC audio |
-| File-size limit | Verified against the previously inspected 15 MB portal limit | Pitch 1,205,952 bytes; video 2,095,674 bytes; summary 44,076 bytes |
+| Video no longer than three minutes | Verified | 133.407 seconds; H.264 video and AAC audio |
+| File-size limit | Verified against the previously inspected 15 MB portal limit | Pitch 1,206,005 bytes; video 3,395,936 bytes; summary 44,078 bytes |
 | Rendered visual QA | Verified | All five current pitch pages, summary, editable Figma deck and HTML final slide inspected; video duration and tracks checked |
 | Workflow correctness | Verified | 8 Python workflow tests passed; JavaScript syntax checks passed; browser-session generate → approve → fan action → withdrawal flow passed |
 | Static Hostinger deployment | Prior version verified publicly on 5 October 2026 | https://boundary.aqionlabs.com/web/; updated artifacts require a fresh post-deploy check |
@@ -31,14 +31,14 @@ Evidence snapshot: 5 October 2026, Asia/Dubai. This file distinguishes completed
 
 ## Required owner actions before submission
 
-1. The revised video and PDFs were fetched from their versioned Hostinger URLs on 5 October 2026 and their SHA-256 hashes matched `DELIVERABLES.md`. The browser prototype is served at the fresh release URL below. Standard unversioned URLs may remain cached briefly.
+1. The earlier video and PDFs were fetched from versioned Hostinger URLs on 5 October 2026. The newly revised video and PDFs require a fresh post-deploy hash check. Standard unversioned URLs may remain cached briefly.
 2. Use these judge-facing URLs:
    - https://boundary.aqionlabs.com/web/?v=93da293c
-   - https://boundary.aqionlabs.com/Boundary-Demo.mp4?v=20261005b
-   - https://boundary.aqionlabs.com/Boundary-Pitch.pdf?v=20261005b
-   - https://boundary.aqionlabs.com/Boundary-Pitch.html?v=20261005b
-   - https://boundary.aqionlabs.com/Boundary-Summary.pdf?v=20261005b
-3. Confirm Jafer Mohammed's and Sumayya's supplied roles/contributions, that the required female-contributor condition is satisfied, and that each required participant registration exists. No gender, leadership or contribution claim is inferred from names.
+   - https://boundary.aqionlabs.com/Boundary-Demo.mp4?v=20261005c
+   - https://boundary.aqionlabs.com/Boundary-Pitch.pdf?v=20261005c
+   - https://boundary.aqionlabs.com/Boundary-Pitch.html?v=20261005c
+   - https://boundary.aqionlabs.com/Boundary-Summary.pdf?v=20261005c
+3. Confirm Jafer Mohammed's and Sumaiyya Sulaiman's supplied roles/contributions, that the required female-contributor condition is satisfied, and that each required participant registration exists. No gender, leadership or contribution claim is inferred from names.
 4. Resolve the apparent tension between the rules' external-sharing restriction and the required judge-accessible video URL. Use only an organizer-permitted URL. Keep the GitHub repository private unless the organizer explicitly permits publication.
 5. Sign in to Ignyte, recheck the live cutoff time/timezone and current upload fields, then upload the five-slide pitch and paste the permitted video URL.
 6. Review the final preview and personally authorize the submission. Save the submission receipt or confirmation screen.

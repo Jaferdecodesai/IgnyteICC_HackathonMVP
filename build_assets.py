@@ -53,7 +53,7 @@ def page(c,n,section,dark=False):
     label(c,64,674,'BOUNDARY  /  ICC × IGNYTE CONCEPT',GOLD if dark else MUTED)
     label(c,1025,674,section,GOLD if dark else MUTED)
     stroke(c,'#4E6657' if dark else LINE);c.line(64,650,1216,650)
-    text(c,64,36,'JAFER MOHAMMED  ·  SUMAYYA',11,'Mono',ink)
+    text(c,64,36,'JAFER MOHAMMED  ·  SUMAIYYA SULAIMAN',11,'Mono',ink)
     label(c,1160,36,f'0{n} / 05',GOLD if dark else MUTED)
 def footer_team(c):
     # Team appears in the common page footer; no unsupported roles are assigned.
@@ -136,7 +136,7 @@ def build_pitch():
     ]):
         x=64+j*390;rect(c,x,169,366,193,WHITE,12);label(c,x+20,327,num,GOLD);text(c,x+20,286,heading,20,'SansBold',INK);multiline(c,x+20,248,body,322,16,23,'Sans',MUTED)
     text(c,64,120,'If it helps, expand. If it does not, learn why.',21,'SansBold',INK)
-    text(c,64,88,'Jafer Mohammed — Founder & CEO, AqionLabs   ·   Sumayya — Chief of Marketing',14,'Sans',INK)
+    text(c,64,88,'Jafer Mohammed — Founder & CEO, Aqionlabs.ai   ·   Sumaiyya Sulaiman — Marketing Head',14,'Sans',INK)
     text(c,64,65,'Proposed pilot only. No ICC partnership, athlete permissions or measured uplift are claimed.',13,'Sans',MUTED)
     footer_team(c);c.showPage();c.save()
 
@@ -159,8 +159,8 @@ def build_summary():
         label(c,40,y,title,GOLD);y-=26
         y=multiline(c,40,y,body,515,12.5,18,'Sans',INK)-25
     divider(c,40,105,515)
-    text(c,40,82,'Jafer Mohammed · Founder & CEO, AqionLabs',11.6,'SansBold',INK)
-    text(c,40,64,'Sumayya · Chief of Marketing',11.6,'SansBold',INK)
+    text(c,40,82,'Jafer Mohammed · Founder & CEO, Aqionlabs.ai',11.6,'SansBold',INK)
+    text(c,40,64,'Sumaiyya Sulaiman · Marketing Head',11.6,'SansBold',INK)
     text(c,40,40,'boundary.aqionlabs.com/web/  ·  Demo video: boundary.aqionlabs.com/Boundary-Demo.mp4',9,'Sans',MUTED)
 
     c.showPage();c.save()
@@ -204,7 +204,7 @@ def build_walkthrough():
     multiline(c,64,522,'Measure what\nactually changes.',760,67,68,'Serif',BONE)
     multiline(c,66,287,'Coverage breadth. Qualified fan actions. Editor time. Athlete permission and editorial review in every group.',660,22,32,'Sans',BONE)
     field(c,1040,363,0.9)
-    text(c,64,88,'JAFER MOHAMMED  ·  SUMAYYA',15,'Mono',GOLD)
+    text(c,64,88,'JAFER MOHAMMED  ·  SUMAIYYA SULAIMAN',15,'Mono',GOLD)
     c.showPage()
     c.save()
 

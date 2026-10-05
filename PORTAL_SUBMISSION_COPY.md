@@ -20,7 +20,7 @@ Editorial capacity and distribution often concentrate on already visible players
 
 ## Prototype evidence
 
-The browser prototype ranks a six-player fictional match with an adjustable weighting; generates exact-number template drafts in English, Arabic and Hindi; shows a scorecard source ID; requires editor approval; blocks or withdraws stories when demo permission is off; records follow/learn/watch-intent demo clicks; and exports an event trail. Eight automated workflow tests pass. The narration video is about 106 seconds. It is a walkthrough built from actual prototype screenshots, not a live model demonstration.
+The browser prototype ranks a six-player fictional match with an adjustable weighting; generates exact-number template drafts in English, Arabic and Hindi; shows a scorecard source ID; requires editor approval; blocks or withdraws stories when demo permission is off; records follow/learn/watch-intent demo clicks; and exports an event trail. Eight automated workflow tests pass. The narration video is about 2 minutes 13 seconds. It is a walkthrough built from actual prototype screenshots, not a live model demonstration.
 
 ## Proposed production path and impact
 
@@ -30,9 +30,9 @@ With permission from an ICC or member-body partner, use licensed scorecards and 
 
 - Pitch deck: `Boundary-Pitch.pdf` (five slides; about 1.2 MB).
 - Separate one-page summary, if the portal accepts one: `Boundary-Summary.pdf`.
-- Video demo URL: https://boundary.aqionlabs.com/Boundary-Demo.mp4?v=20261005b (versioned link avoids an older cached video; confirm portal acceptance of this hosting choice).
+- Video demo URL: https://boundary.aqionlabs.com/Boundary-Demo.mp4?v=20261005c (versioned link avoids an older cached video; confirm portal acceptance of this hosting choice).
 - Live prototype URL: https://boundary.aqionlabs.com/web/?v=93da293c (versioned link avoids an older cached page).
-- Team: Jafer Mohammed — Founder & CEO, AqionLabs; Sumayya — Chief of Marketing. Confirm the required female-contributor eligibility and registrations before entering.
+- Team: Jafer Mohammed — Founder & CEO, Aqionlabs.ai; Sumaiyya Sulaiman — Marketing Head. Confirm the required female-contributor eligibility and registrations before entering.
 - Confirm current deadline, file size and terms after sign-in. The public challenge page redirected to login on 5 October 2026.
 
 The package and demo should not be described as ICC-affiliated, live AI, validated for fairness, or backed by measured growth. The website is publicly deployed; its story and fan-action state remains isolated to each visitor's browser.
