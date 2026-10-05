@@ -1,4 +1,4 @@
-"""Boundary local editorial workflow. Synthetic fixtures; no external publishing."""
+"""Boundary editorial workflow. Synthetic fixtures; no external publishing."""
 import copy
 import json
 import math
@@ -76,7 +76,7 @@ class Engine:
             athletes = self.rows(db, 'athletes')
             stories = self.rows(db, 'stories')
             events = self.rows(db, 'events')
-        return dict(self.rank(70,athletes), stories=stories, events=events, metrics={'published':sum(s['status']=='approved' for s in stories), 'fan_actions':sum(e['type']=='fan_action' for e in events)}, mode='local', notice='Demonstration data only. Local template generation; no live model or public publishing.')
+        return dict(self.rank(70,athletes), stories=stories, events=events, metrics={'published':sum(s['status']=='approved' for s in stories), 'fan_actions':sum(e['type']=='fan_action' for e in events)}, mode='demo', notice='Demonstration data only. Template-generated copy; no live model or public publishing.')
 
     def event(self, db, kind, **kwargs):
         event = dict(id=uuid.uuid4().hex, type=kind, timestamp=time.time(), **kwargs)
@@ -109,7 +109,7 @@ class Engine:
             else:
                 title=f"{a['name']}: एक प्रदर्शन जिसे जानना चाहिए"
                 body=f"{a['name']} ने {a['team']} के लिए {a['balls']} गेंदों पर {a['runs']} रन बनाए और {a['wickets']} विकेट लिए। {context} प्रदर्शन को जानें, खेल को समझें और अगली कहानी देखें।"
-            story=dict(id=uuid.uuid4().hex,athlete_id=a['id'],athlete_name=a['name'],language=language,title=title,body=body,sources=[a['source']],facts=facts,status='draft',mode='local template',created_at=time.time(),trace=[{'step':'Consent','status':'passed','detail':'Permission checked against current athlete record.'},{'step':'Retrieve','status':'passed','detail':a['source']['id']},{'step':'Compose','status':'passed','detail':'Versioned local template '+language+'-v1; numeric facts inserted directly.'},{'step':'Review','status':'pending','detail':'Editorial approval required; no external publishing tool.'}])
+            story=dict(id=uuid.uuid4().hex,athlete_id=a['id'],athlete_name=a['name'],language=language,title=title,body=body,sources=[a['source']],facts=facts,status='draft',mode='template',created_at=time.time(),trace=[{'step':'Consent','status':'passed','detail':'Permission checked against current athlete record.'},{'step':'Retrieve','status':'passed','detail':a['source']['id']},{'step':'Compose','status':'passed','detail':'Versioned template '+language+'-v1; numeric facts inserted directly.'},{'step':'Review','status':'pending','detail':'Editorial approval required; no external publishing tool.'}])
             db.execute('INSERT INTO stories VALUES (?,?)',(story['id'],json.dumps(story)))
             self.event(db,'draft_created',story_id=story['id'],athlete_id=a['id'],language=language)
             return story
@@ -125,7 +125,7 @@ class Engine:
                 raise WorkflowError('Approval blocked: permission was withdrawn. Create a fresh draft after permission is restored.')
             if s['status']=='approved': return s
             s['status']='approved'
-            s['trace'][-1]={'step':'Review','status':'passed','detail':'Approved by local demo editor. Available in local fan preview only.'}
+            s['trace'][-1]={'step':'Review','status':'passed','detail':'Approved by demo editor. Available in browser fan preview only.'}
             db.execute('UPDATE stories SET payload=? WHERE id=?',(json.dumps(s),s['id']))
             self.event(db,'approved',story_id=s['id'])
             return s

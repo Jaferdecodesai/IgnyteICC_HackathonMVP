@@ -8,11 +8,11 @@ Boundary — Make the Performance Seen
 
 ## Track
 
-Track selection pending evidence. The browser workflow is deployed at https://boundary.aqionlabs.com/web/ and works with fictional data. The current materials demonstrate Prototype-track functionality; use the Scale-up track only if functional-product and traction or pilot-readiness evidence can be documented.
+Prototype track. The working browser demo is public at https://boundary.aqionlabs.com/web/ and uses fictional data. The video walkthrough is under three minutes. No scale-up traction or secured pilot is claimed.
 
 ## Short summary
 
-Boundary helps women's-sport editors find overlooked performances and turn them into stories that athletes can permit and fans can act on. A transparent coverage heuristic suggests candidates for human review. Drafts carry their source facts, editors approve publication to a browser-local fan preview, and permission withdrawal removes the story. The public demo runs at https://boundary.aqionlabs.com/web/ with fictional cricket data and English, Arabic and Hindi templates. A proposed tournament pilot would test whether broader athlete exposure translates into qualified fan interest without sacrificing accuracy, consent or editorial time.
+Boundary helps ICC and member-body editors spot women’s cricket performances that may be under-covered, check source facts and athlete permission, approve stories, and learn whether fans respond. It complements ICC’s existing creators, multilingual coverage and fan tools by supporting the decision of who gets a story. The public demo at https://boundary.aqionlabs.com/web/ uses fictional cricket data and English, Arabic and Hindi templates. A proposed tournament pilot would compare coverage breadth, fan response, accuracy and editor time with the current workflow.
 
 ## Problem and distinctive value
 
@@ -20,7 +20,7 @@ Editorial capacity and distribution often concentrate on already visible players
 
 ## Prototype evidence
 
-The browser prototype ranks a six-player fictional match with an adjustable weighting; generates exact-number local drafts in English, Arabic and Hindi; shows a scorecard source ID; requires editor approval; blocks or withdraws stories when demo permission is off; records local follow/learn/watch-intent clicks; and exports an event trail. Eight automated workflow tests pass. The narration video is 100.438 seconds. It is a walkthrough built from actual prototype screenshots, not a live model demonstration.
+The browser prototype ranks a six-player fictional match with an adjustable weighting; generates exact-number template drafts in English, Arabic and Hindi; shows a scorecard source ID; requires editor approval; blocks or withdraws stories when demo permission is off; records follow/learn/watch-intent demo clicks; and exports an event trail. Eight automated workflow tests pass. The narration video is about 106 seconds. It is a walkthrough built from actual prototype screenshots, not a live model demonstration.
 
 ## Proposed production path and impact
 
@@ -32,7 +32,7 @@ With permission from an ICC or member-body partner, use licensed scorecards and 
 - Separate one-page summary, if the portal accepts one: `Boundary-Summary.pdf`.
 - Video demo URL: https://boundary.aqionlabs.com/Boundary-Demo.mp4 (verified accessible without sign-in on 5 October 2026; confirm portal acceptance of this hosting choice).
 - Live prototype URL: https://boundary.aqionlabs.com/web/ (verified working browser flow on 5 October 2026).
-- Team: Jafer Mohammed; Sumaiyya Sulaiman. Confirm each person's role and the required female-contributor eligibility before entering it.
+- Team: Jafer Mohammed — Founder & CEO, AqionLabs; Sumayya — Chief of Marketing. Confirm the required female-contributor eligibility and registrations before entering.
 - Confirm current deadline, file size and terms after sign-in. The public challenge page redirected to login on 5 October 2026.
 
 The package and demo should not be described as ICC-affiliated, live AI, validated for fairness, or backed by measured growth. The website is publicly deployed; its story and fan-action state remains isolated to each visitor's browser.

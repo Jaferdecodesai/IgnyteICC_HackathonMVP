@@ -1,6 +1,6 @@
 # Hostinger deployment
 
-Boundary supports two private-repository deployment paths. Both remain fully local: no external AI API, analytics service, account system or live ICC feed is used.
+Boundary supports two private-repository deployment paths. Both avoid an external AI API, analytics service, account system and live ICC feed.
 
 ## Recommended for a public prototype: Web or Cloud hosting
 
@@ -13,7 +13,7 @@ This path is static and works with Hostinger's hPanel Git deployment. The workfl
 5. Deploy. The repository-root `index.html` opens the static app in `web/`.
 6. Enable Hostinger auto-deployment only if desired. Treat the webhook URL as a secret.
 
-After deployment, verify: Coverage desk loads; a story can be generated and approved; Fan view records an action; Impact exports `boundary-evidence.json`; refreshing preserves the browser-local session.
+After deployment, verify: Coverage desk loads; a story can be generated and approved; Fan view records an action; Impact exports `boundary-evidence.json`; refreshing preserves the browser session.
 
 Run the automated judge-accessibility check against the final domain:
 
@@ -21,7 +21,7 @@ Run the automated judge-accessibility check against the final domain:
 python3 verify_deployment.py https://your-domain.example/
 ```
 
-It checks the site root, browser-local prototype assets, direct MP4 demo URL, both PDFs, response types, off-site/login redirects and the 15 MB pitch limit. A passing check does not replace the final visual walkthrough or Ignyte submission receipt.
+It checks the site root, browser-session prototype assets, direct MP4 demo URL, both PDFs, response types, off-site/login redirects and the 15 MB pitch limit. A passing check does not replace the final visual walkthrough or Ignyte submission receipt.
 
 ## Full Python/SQLite mode: Hostinger VPS only
 

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#193c32">
-  <meta name="description" content="Boundary: an editorial workflow connecting women's sporting performances to new audiences. Fictional competition prototype.">
+  <meta name="description" content="Boundary: a demo editorial workflow to help ICC and member-body teams find under-covered women’s cricket performances, check story facts and measure fan interest.">
   <title>Boundary — Make the performance seen</title>
   <link rel="stylesheet" href="styles.css">
   <script src="static-engine.js" defer></script>
@@ -14,7 +14,7 @@
   <a class="skip-link" href="#content">Skip to content</a>
   <aside class="sidebar">
     <a href="#coverage" class="brand" aria-label="Boundary home"><span class="brand-mark" aria-hidden="true">b.</span><span>boundary<span class="brand-caption">BEYOND THE SCORE</span></span></a>
-    <div class="workspace"><span class="workspace-mark">W</span><div>Women's cricket lab<small>Competition prototype</small></div></div>
+    <div class="workspace"><span class="workspace-mark">W</span><div>Women's cricket desk<small>Competition prototype</small></div></div>
     <span class="nav-caption">YOUR WORKSPACE</span>
     <nav aria-label="Main navigation">
       <button class="nav-item active" data-view="coverage" aria-current="page"><span aria-hidden="true">01</span>Coverage desk</button>
@@ -22,7 +22,7 @@
       <button class="nav-item" data-view="fan"><span aria-hidden="true">03</span>Fan view</button>
       <button class="nav-item" data-view="impact"><span aria-hidden="true">04</span>Impact</button>
     </nav>
-    <div class="sidebar-bottom"><p>From a great innings<br>to a lasting connection.</p><button class="text-button" id="guide-button">Explore the demo <span aria-hidden="true">↗</span></button><div class="sidebar-footer"><span class="live-dot"></span> Local demonstration</div></div>
+    <div class="sidebar-bottom"><p>From a great innings<br>to a lasting connection.</p><button class="text-button" id="guide-button">Explore the demo <span aria-hidden="true">↗</span></button><div class="sidebar-footer"><span class="live-dot"></span> Public browser demo</div></div>
   </aside>
   <input type="file" id="dataset-file" accept="application/json,.json" hidden aria-label="Import synthetic athlete dataset">
   <main id="content" tabindex="-1">
@@ -31,6 +31,6 @@
     <div id="app" aria-busy="true"><div class="loading"><span class="eyebrow">BOUNDARY WORKSPACE</span><h1>Preparing the coverage desk.</h1><p>Loading the fictional match and editorial records…</p><div class="skeleton"></div><div class="skeleton short"></div></div></div>
     <footer class="main-footer"><span>BOUNDARY · ICC × IGNYTE CONCEPT</span><span>Demonstration data only. No ICC affiliation or live feed.</span></footer>
   </main>
-  <dialog id="guide"><div class="dialog-head"><span class="eyebrow">A THREE-MINUTE WALKTHROUGH</span><button class="icon-button" id="close-guide" aria-label="Close demo guide">×</button></div><h2>Follow the story.</h2><ol class="guide-steps"><li><strong>Find a performance.</strong><p>Adjust the coverage-gap weight and select an athlete. The ranking is an editorial aid, never a judgment of an athlete's value.</p></li><li><strong>Make it understandable.</strong><p>Create a source-linked story in English, Arabic or Hindi. Inspect the evidence and approve the draft.</p></li><li><strong>Make a connection.</strong><p>Visit Fan view and try a fan action. Return to Impact to see this session's recorded interactions.</p></li><li><strong>Keep the athlete in control.</strong><p>Withdraw story consent in Story studio and see publication become unavailable.</p></li></ol><p class="fineprint">Local mode creates deterministic demonstration copy. It does not call a live language model. Export contains demo data only.</p><button class="primary" id="start-guide">Start at the coverage desk <span aria-hidden="true">→</span></button></dialog>
+  <dialog id="guide"><div class="dialog-head"><span class="eyebrow">A THREE-MINUTE WALKTHROUGH</span><button class="icon-button" id="close-guide" aria-label="Close demo guide">×</button></div><h2>Follow the story.</h2><ol class="guide-steps"><li><strong>Find a performance.</strong><p>Adjust the coverage-gap weight and select an athlete. The ranking is an editorial aid, never a judgment of an athlete's value.</p></li><li><strong>Make it understandable.</strong><p>Create a source-linked story in English, Arabic or Hindi. Inspect the evidence and approve the draft.</p></li><li><strong>Make a connection.</strong><p>Visit Fan view and try a fan action. Return to Impact to see this session's recorded interactions.</p></li><li><strong>Keep the athlete in control.</strong><p>Withdraw story consent in Story studio and see publication become unavailable.</p></li></ol><p class="fineprint">This browser demo creates deterministic copy. It does not call a live language model. Export contains demo data only.</p><button class="primary" id="start-guide">Start at the coverage desk <span aria-hidden="true">→</span></button></dialog>
 </body>
 </html>

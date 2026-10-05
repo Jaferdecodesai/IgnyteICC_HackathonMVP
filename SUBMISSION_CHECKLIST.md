@@ -1,8 +1,8 @@
 # Submission handoff — not yet submitted
 
-Team names provided: **Jafer Mohammed and Sumaiyya Sulaiman**. Do not infer leadership, gender, roles or eligibility solely from names. Confirm the required female contributor and describe both members’ actual work before entry. Do not select the all-female category without eligibility.
+Team information provided: **Jafer Mohammed — Founder & CEO, AqionLabs; Sumayya — Chief of Marketing**. Confirm the required female contributor, full name for Sumayya if the form requires it, and each participant’s registration before entry. Do not select the all-female category without eligibility.
 
-## Local deliverables
+## Submission deliverables
 
 See `README.md`, pitch PDF, summary PDF, source files, narrated demo and evidence captures. The prototype is publicly hosted as a static browser demo at https://boundary.aqionlabs.com/web/. It demonstrates engineering and workflow; it does not demonstrate live generative AI, ICC integration, production scale, users or outcomes.
 
@@ -21,4 +21,4 @@ The original request mentioned an attached Canvas, but no ICC Canvas source was 
 
 ## Software and rights inventory
 
-Application: Python standard library (PSF licence), SQLite (public domain), browser platform APIs. No paid service needed. Build-only tooling uses ReportLab, Pillow, ffmpeg, local macOS speech synthesis and bundled open fonts; these tools are not shipped in the source package. Source font licence notices are in the installed canvas-design font directory. Before commercial redistribution, audit all tooling/assets and confirm permitted font/voice use. No third-party logos, athlete photographs, footage or proprietary sports feeds are included. This inventory is not legal advice or a legal ownership determination.
+Application: Python standard library (PSF licence), SQLite (public domain), browser platform APIs. No paid service needed. Build-only tooling uses ReportLab, Pillow, ffmpeg, macOS speech synthesis and bundled open fonts; these tools are not shipped in the source package. Source font licence notices are in the installed canvas-design font directory. Before commercial redistribution, audit all tooling/assets and confirm permitted font/voice use. No third-party logos, athlete photographs, footage or proprietary sports feeds are included. This inventory is not legal advice or a legal ownership determination.

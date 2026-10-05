@@ -34,7 +34,7 @@ class Handler(SimpleHTTPRequestHandler):
     def do_POST(self):
         if self.headers.get('Host','').split(':')[0] not in ('localhost','127.0.0.1'):
             return self.respond({'error':'Loopback host required'},403)
-        # Avoid writes through cross-origin browser requests. Local demo has no public auth.
+        # Avoid writes through cross-origin browser requests. Development server has no public auth.
         if self.headers.get('Origin') and self.headers['Origin'] != 'http://'+self.headers.get('Host',''):
             return self.respond({'error':'Cross-origin write rejected'},403)
         if self.headers.get('Content-Type','').split(';')[0]!='application/json':return self.respond({'error':'JSON required'},415)

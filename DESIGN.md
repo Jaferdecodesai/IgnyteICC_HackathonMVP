@@ -8,13 +8,13 @@ Each screen has one principal task. The coverage desk explains discovery, the st
 
 Colour never carries permission or status alone. Text labels, keyboard controls, semantic forms and visible focus states support access. Arabic stories switch reading direction; the English interface remains a prototype limitation. Small-screen layouts retain the same information hierarchy with horizontal navigation and a scrollable data table.
 
-The submission uses five restrained landscape pages. The first establishes purpose; subsequent pages make the mechanism, implementation, measurement and pilot ask concrete. Real local prototype captures provide evidence. Every future capability is visibly distinguished from what runs today.
+The submission uses five restrained landscape pages. The first establishes purpose; subsequent pages make the mechanism, implementation, measurement and pilot ask concrete. Real prototype captures provide evidence. Every future capability is visibly distinguished from what runs today.
 
 ## Decision record
 
 - Chosen: women’s-sport visibility and editorial discovery, with secondary fan engagement. Not a medical or injury-prevention system.
 - Rejected as main USP: generic fan chatbot (ICC already offers a companion); automatic highlights (established tooling); health coach (clinical evidence and sensitive data unavailable).
-- Fully local: standard-library Python, SQLite and vanilla JavaScript. No model credentials, cloud deployment, telemetry or publishing.
+- Public static deployment: vanilla JavaScript browser demo; Python and SQLite provide a development mode. No model credentials, telemetry or publishing.
 - Runtime is a bounded workflow, not autonomous multi-agent execution. “Agentic” architecture is a future option only where it adds tested value.
 - Canvas source was not supplied. These are new editable submission assets, not an update to an existing Canvas document.
-- Team names supplied: Jafer Mohammed and Sumaiyya Sulaiman. Roles, contribution descriptions, eligibility and leadership claims require their confirmation.
+- Team roles supplied: Jafer Mohammed — Founder & CEO, AqionLabs; Sumayya — Chief of Marketing. Confirm contribution descriptions, eligibility and registration before submission.

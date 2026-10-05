@@ -54,7 +54,7 @@
   }
   function state() {
     const data = load();
-    return {...rank(70,data.athletes),stories:copy(data.stories),events:copy(data.events),metrics:{published:data.stories.filter(s=>s.status==='approved').length,fan_actions:data.events.filter(e=>e.type==='fan_action').length},mode:'browser-local',notice:'Demonstration data only. Stored in this browser; no live model, account or public publishing.'};
+    return {...rank(70,data.athletes),stories:copy(data.stories),events:copy(data.events),metrics:{published:data.stories.filter(s=>s.status==='approved').length,fan_actions:data.events.filter(e=>e.type==='fan_action').length},mode:'browser-demo',notice:'Demonstration data only. Stored in this browser; no live model, account or public publishing.'};
   }
   function event(data,type,details={}) { data.events.push({id:uid(),type,timestamp:now(),...details}); }
   function generate(athleteId, language) {
@@ -73,7 +73,7 @@
       ar:[`${a.name}: أداء يستحق الاهتمام`,`سجلت ${a.name} عدد ${a.runs} من الركضات من ${a.balls} كرة، وأخذت ${a.wickets} ويكيت لصالح فريق ${a.team}. ${context} اكتشفوا تفاصيل الأداء وتعرّفوا على اللعبة وتابعوا القصة التالية.`],
       hi:[`${a.name}: एक प्रदर्शन जिसे जानना चाहिए`,`${a.name} ने ${a.team} के लिए ${a.balls} गेंदों पर ${a.runs} रन बनाए और ${a.wickets} विकेट लिए। ${context} प्रदर्शन को जानें, खेल को समझें और अगली कहानी देखें।`]
     }[language];
-    const story={id:uid(),athlete_id:a.id,athlete_name:a.name,language,title:copyByLanguage[0],body:copyByLanguage[1],sources:[copy(a.source)],facts:`${a.runs} runs from ${a.balls} balls; ${a.wickets} wickets.`,status:'draft',mode:'browser-local template',created_at:now(),trace:[{step:'Consent',status:'passed',detail:'Permission checked against current athlete record.'},{step:'Retrieve',status:'passed',detail:a.source.id},{step:'Compose',status:'passed',detail:`Versioned local template ${language}-v1; numeric facts inserted directly.`},{step:'Review',status:'pending',detail:'Editorial approval required; no external publishing tool.'}]};
+    const story={id:uid(),athlete_id:a.id,athlete_name:a.name,language,title:copyByLanguage[0],body:copyByLanguage[1],sources:[copy(a.source)],facts:`${a.runs} runs from ${a.balls} balls; ${a.wickets} wickets.`,status:'draft',mode:'browser-demo template',created_at:now(),trace:[{step:'Consent',status:'passed',detail:'Permission checked against current athlete record.'},{step:'Retrieve',status:'passed',detail:a.source.id},{step:'Compose',status:'passed',detail:`Versioned language template ${language}-v1; numeric facts inserted directly.`},{step:'Review',status:'pending',detail:'Editorial approval required; no external publishing tool.'}]};
     data.stories.push(story);event(data,'draft_created',{story_id:story.id,athlete_id:a.id,language});save(data);return copy(story);
   }
   function approve(storyId) {
@@ -81,7 +81,7 @@
     if (!story) fail('Story not found.');
     const a=data.athletes.find(row=>row.id===story.athlete_id);
     if (!a?.consent || story.status==='withdrawn') fail('Approval blocked: permission was withdrawn. Create a fresh draft after permission is restored.');
-    if (story.status!=='approved') {story.status='approved';story.trace[story.trace.length-1]={step:'Review',status:'passed',detail:'Approved by browser-local demo editor. Available in this browser preview only.'};event(data,'approved',{story_id:story.id});save(data);}
+    if (story.status!=='approved') {story.status='approved';story.trace[story.trace.length-1]={step:'Review',status:'passed',detail:'Approved by browser-demo demo editor. Available in this browser preview only.'};event(data,'approved',{story_id:story.id});save(data);}
     return copy(story);
   }
   function consent(athleteId, value) {
@@ -113,7 +113,7 @@
     const data={athletes:clean,stories:[],events:[]};event(data,'dataset_imported',{count:clean.length});save(data);return state();
   }
   async function request(path, data) {
-    const url=new URL(path,'https://boundary.local');
+    const url=new URL(path,'https://boundary.example');
     if (!data && url.pathname==='/api/state') return state();
     if (!data && url.pathname==='/api/rank') return rank(url.searchParams.get('weight') ?? 70);
     if (data && url.pathname==='/api/story') return generate(data.athlete_id,data.language||'en');

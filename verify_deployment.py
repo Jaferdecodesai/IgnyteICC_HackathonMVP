@@ -45,6 +45,7 @@ def check(base_url):
         "stylesheet": ("web/styles.css", "text/css"),
         "demo video": ("Boundary-Demo.mp4", "video/mp4"),
         "pitch": ("Boundary-Pitch.pdf", "application/pdf"),
+        "editable pitch": ("Boundary-Pitch.html", "text/html"),
         "summary": ("Boundary-Summary.pdf", "application/pdf"),
     }
     failures = []
@@ -74,7 +75,7 @@ def check(base_url):
     if "prototype" in results and b"Boundary" not in results["prototype"]["data"]:
         failures.append("prototype: Boundary title/content was not found")
     if "browser engine" in results and b"boundary-demo-v1" not in results["browser engine"]["data"]:
-        failures.append("browser engine: browser-local API was not found")
+        failures.append("browser engine: browser-session API was not found")
     if "demo video" in results and results["demo video"]["data"][4:8] != b"ftyp":
         failures.append("demo video: response does not begin with an MP4 signature")
     for name in ("pitch", "summary"):
@@ -96,12 +97,12 @@ def check(base_url):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("url", help="HTTPS site root, for example https://boundary.example.com/")
-    parser.add_argument("--allow-local", action="store_true", help="Allow localhost for repository smoke tests only")
+    parser.add_argument("--allow-loopback", action="store_true", help="Allow localhost for repository smoke tests only")
     args = parser.parse_args()
     parsed = urlparse(args.url)
-    local = parsed.hostname in {"localhost", "127.0.0.1", "::1"}
-    if parsed.scheme != "https" and not (args.allow_local and parsed.scheme == "http" and local):
-        parser.error("Use an HTTPS public URL. --allow-local permits HTTP only for localhost smoke tests.")
+    is_loopback = parsed.hostname in {"localhost", "127.0.0.1", "::1"}
+    if parsed.scheme != "https" and not (args.allow_loopback and parsed.scheme == "http" and is_loopback):
+        parser.error("Use an HTTPS public URL. --allow-loopback permits HTTP only for localhost smoke tests.")
     base_url = args.url if args.url.endswith("/") else args.url + "/"
     sys.exit(check(base_url))
 

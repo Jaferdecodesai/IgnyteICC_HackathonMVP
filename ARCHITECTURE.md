@@ -7,14 +7,14 @@ Browser: coverage / studio / fan preview / impact
               │ same-origin JSON, loopback only
 Python HTTP API ── Engine ── SQLite
                     │
-Permission → source record → local language template
+Permission → source record → language template
                     │
                editor approval
                     │ permission rechecked
-              local fan preview → intent event → evidence export
+              browser fan preview → intent event → evidence export
 ```
 
-No external dependencies at runtime. Static assets are local; generation is deterministic. SQLite transactions serialize permission checks with draft/approval mutations. Approval is idempotent. Revocation marks all of the athlete’s stories withdrawn, and renewed permission cannot silently reactivate them. Imports are validated completely before atomically replacing the demo dataset. The event trail persists but is not tamper-evident.
+No external dependencies at runtime. Static assets are bundled; generation is deterministic. SQLite transactions serialize permission checks with draft/approval mutations. Approval is idempotent. Revocation marks all of the athlete’s stories withdrawn, and renewed permission cannot silently reactivate them. Imports are validated completely before atomically replacing the demo dataset. The event trail persists but is not tamper-evident.
 
 ## Contracts
 
@@ -25,7 +25,7 @@ No external dependencies at runtime. Static assets are local; generation is dete
 | POST `/api/story` | athlete_id, language: en/ar/hi | draft with source ID, facts and trace |
 | POST `/api/approve` | story_id | approved locally; current permission checked |
 | POST `/api/consent` | athlete_id, consent: boolean | state; revocation withdraws stories |
-| POST `/api/event` | story_id, action: follow/learn/watch | local event count |
+| POST `/api/event` | story_id, action: follow/learn/watch | demo event count |
 | POST `/api/import` | athletes: array | replaced demo state |
 | POST `/api/reset` | empty object | synthetic starting state |
 | GET `/api/export` | none | downloadable state JSON |
@@ -42,16 +42,16 @@ The “20” wicket coefficient is a demonstrator assumption, not a calibrated v
 
 - Fictional names and original generated field illustration; no ICC logos, footage, photos, proprietary datasets or biometric/medical data.
 - Imported names/body content are HTML-escaped; SQL data values are parameterized. There is no model prompt surface or model tool execution.
-- Loopback bind and Host/Origin checks reduce accidental remote use; no user authentication, role separation, encryption-at-rest, signed consent or legal rights management. Anyone with local machine access can change demo consent. Do not use for real athlete records.
-- Fan events are anonymous local clicks, not distinct humans, verified engagement or retention. No third-party trackers.
-- Consent revocation removes content from the local preview, not existing exports, downloaded copies or an external platform.
+- Loopback bind and Host/Origin checks reduce accidental remote use; no user authentication, role separation, encryption-at-rest, signed consent or legal rights management. Anyone with access to the same machine can change demo consent. Do not use for real athlete records.
+- Fan events are anonymous demo clicks, not distinct humans, verified engagement or retention. No third-party trackers.
+- Consent revocation removes content from the browser preview, not existing exports, downloaded copies or an external platform.
 - Accessibility intent: semantic headings/forms, focus styling, keyboard operations, no animation dependency, Arabic direction support. Full WCAG audit and fluent language review are not completed.
 
 ## Proposed production architecture — not implemented
 
 Ingest licensed scorecards and comparable owned-channel analytics through tenant-scoped adapters. Store immutable source versions and athlete permissions with purpose, channel, duration and withdrawal mechanism. Editors select a story opportunity; a bounded generation service retrieves only allowlisted records, treats retrieved text as untrusted data, and produces JSON claims mapped to source IDs. Validate numbers deterministically, prohibit invented quotes or sensitive inferences, and route unsupported claims to manual drafting. Permission, factual review, language review and human approval gate every publishing operation.
 
-Use an authenticated editor service, Postgres tenant isolation, queued jobs, per-tenant quotas, bounded retries, cached approved translations and a transactional publish outbox. Check permission again at dispatch; support takedown hooks and record failures. Keep model credentials server-side. Add audit retention, encryption, backup recovery and data access controls before any real pilot. No autonomous social publishing. Vendor/model choice is deliberately deferred; the user requested local operation.
+Use an authenticated editor service, Postgres tenant isolation, queued jobs, per-tenant quotas, bounded retries, cached approved translations and a transactional publish outbox. Check permission again at dispatch; support takedown hooks and record failures. Keep model credentials server-side. Add audit retention, encryption, backup recovery and data access controls before any real pilot. No autonomous social publishing. Vendor/model choice is deliberately deferred; the user requested a keyless prototype.
 
 ## Proposed evaluation and efficiency
 

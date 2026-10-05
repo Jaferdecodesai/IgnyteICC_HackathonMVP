@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Boundary — ICC Prototype Pitch</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Instrument+Serif&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f2;color:#213e34;font-family:"DM Sans",sans-serif}
+/* ===========================================
+   VIEWPORT FITTING: MANDATORY BASE STYLES
+   Include this ENTIRE file in every presentation.
+   These styles ensure slides fit exactly in the viewport.
+   =========================================== */
+
+/* 1. Lock html/body to viewport */
+html, body {
+    height: 100%;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+}
+
+/* 2. Each slide = exact viewport height */
+.slide {
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh; /* Dynamic viewport height for mobile browsers */
+    overflow: hidden; /* CRITICAL: Prevent ANY overflow */
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+/* 3. Content container with flex for centering */
+.slide-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-height: 100%;
+    overflow: hidden; /* Double-protection against overflow */
+    padding: var(--slide-padding);
+}
+
+/* 4. ALL typography uses clamp() for responsive scaling */
+:root {
+    /* Titles scale from mobile to desktop */
+    --title-size: clamp(1.5rem, 5vw, 4rem);
+    --h2-size: clamp(1.25rem, 3.5vw, 2.5rem);
+    --h3-size: clamp(1rem, 2.5vw, 1.75rem);
+
+    /* Body text */
+    --body-size: clamp(0.75rem, 1.5vw, 1.125rem);
+    --small-size: clamp(0.65rem, 1vw, 0.875rem);
+
+    /* Spacing scales with viewport */
+    --slide-padding: clamp(1rem, 4vw, 4rem);
+    --content-gap: clamp(0.5rem, 2vw, 2rem);
+    --element-gap: clamp(0.25rem, 1vw, 1rem);
+}
+
+/* 5. Cards/containers use viewport-relative max sizes */
+.card, .container, .content-box {
+    max-width: min(90vw, 1000px);
+    max-height: min(80vh, 700px);
+}
+
+/* 6. Lists auto-scale with viewport */
+.feature-list, .bullet-list {
+    gap: clamp(0.4rem, 1vh, 1rem);
+}
+
+.feature-list li, .bullet-list li {
+    font-size: var(--body-size);
+    line-height: 1.4;
+}
+
+/* 7. Grids adapt to available space */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: clamp(0.5rem, 1.5vw, 1rem);
+}
+
+/* 8. Images constrained to viewport */
+img, .image-container {
+    max-width: 100%;
+    max-height: min(50vh, 400px);
+    object-fit: contain;
+}
+
+/* ===========================================
+   RESPONSIVE BREAKPOINTS
+   Aggressive scaling for smaller viewports
+   =========================================== */
+
+/* Short viewports (< 700px height) */
+@media (max-height: 700px) {
+    :root {
+        --slide-padding: clamp(0.75rem, 3vw, 2rem);
+        --content-gap: clamp(0.4rem, 1.5vw, 1rem);
+        --title-size: clamp(1.25rem, 4.5vw, 2.5rem);
+        --h2-size: clamp(1rem, 3vw, 1.75rem);
+    }
+}
+
+/* Very short viewports (< 600px height) */
+@media (max-height: 600px) {
+    :root {
+        --slide-padding: clamp(0.5rem, 2.5vw, 1.5rem);
+        --content-gap: clamp(0.3rem, 1vw, 0.75rem);
+        --title-size: clamp(1.1rem, 4vw, 2rem);
+        --body-size: clamp(0.7rem, 1.2vw, 0.95rem);
+    }
+
+    /* Hide non-essential elements */
+    .nav-dots, .keyboard-hint, .decorative {
+        display: none;
+    }
+}
+
+/* Extremely short (landscape phones, < 500px height) */
+@media (max-height: 500px) {
+    :root {
+        --slide-padding: clamp(0.4rem, 2vw, 1rem);
+        --title-size: clamp(1rem, 3.5vw, 1.5rem);
+        --h2-size: clamp(0.9rem, 2.5vw, 1.25rem);
+        --body-size: clamp(0.65rem, 1vw, 0.85rem);
+    }
+}
+
+/* Narrow viewports (< 600px width) */
+@media (max-width: 600px) {
+    :root {
+        --title-size: clamp(1.25rem, 7vw, 2.5rem);
+    }
+
+    /* Stack grids vertically */
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===========================================
+   REDUCED MOTION
+   Respect user preferences
+   =========================================== */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.2s !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+:root{--field:#19382e;--paper:#f8f7f2;--ink:#213e34;--muted:#66746b;--gold:#d4b870;--slide-padding:clamp(1rem,4vw,4rem)}
+body{overflow-y:auto} .slide{padding:clamp(.7rem,3vw,2.5rem) clamp(1rem,4vw,4rem);justify-content:space-between}
+.slide.dark{background:var(--field);color:var(--paper)}.slide.light{background:var(--paper)}
+header,footer{display:flex;justify-content:space-between;align-items:center;text-transform:uppercase;letter-spacing:.12em;font-size:clamp(.55rem,.9vw,.8rem);color:var(--muted)}
+.dark header,.dark footer{color:var(--gold)}header{border-bottom:1px solid #dce1d8;padding-bottom:clamp(.4rem,1vh,1rem)}.dark header{border-color:#4c6659}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;max-height:88vh;min-height:0}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;margin:0;line-height:1.02;letter-spacing:-.035em}h1{font-size:clamp(2.3rem,6.6vw,7rem);max-width:80vw}h2{font-size:clamp(2rem,5vw,5.4rem);max-width:83vw}
+p{font-size:clamp(.82rem,1.55vw,1.35rem);line-height:1.5;max-width:76ch;margin:0;color:var(--muted)}.dark p{color:#e5ebe1}
+.kicker{color:var(--gold);font-size:clamp(.58rem,1vw,.9rem);letter-spacing:.15em;text-transform:uppercase;margin-bottom:clamp(.7rem,3vh,2rem)}
+.lead{margin-top:clamp(.7rem,3vh,2rem);max-width:64ch}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.5rem,1.5vw,1.3rem);margin-top:clamp(1rem,4vh,3rem)}
+.card{background:white;border-radius:clamp(.5rem,1vw,1rem);padding:clamp(.7rem,2vw,2rem);min-height:clamp(8rem,27vh,16rem);max-height:40vh}
+.card small{color:#b9964d;letter-spacing:.12em}.card h3{font-size:clamp(1rem,1.65vw,1.6rem);margin:clamp(.4rem,2vh,1.5rem) 0 clamp(.3rem,1vh,.8rem)}.card p{font-size:clamp(.72rem,1.23vw,1.08rem)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.4rem,1vw,1rem);margin-top:clamp(1rem,5vh,3.5rem)}.step{background:white;border-radius:1rem;padding:clamp(.7rem,1.4vw,1.5rem);min-height:clamp(9rem,30vh,18rem)}
+.step b{display:inline-grid;place-items:center;border-radius:50%;background:var(--field);color:var(--gold);width:clamp(2rem,3vw,3.4rem);height:clamp(2rem,3vw,3.4rem)}
+.step h3{font-size:clamp(.9rem,1.5vw,1.45rem);margin:clamp(.6rem,3vh,2rem) 0 .6rem}.step p{font-size:clamp(.7rem,1.1vw,1rem)}
+.trail{display:flex;align-items:center;gap:clamp(.35rem,1vw,1rem);background:#315343;border-radius:.8rem;padding:clamp(.7rem,1.5vw,1.3rem);max-width:max-content;margin-top:clamp(1rem,5vh,3rem);color:white;font-size:clamp(.7rem,1.5vw,1.2rem);font-weight:700}
+.note{margin-top:clamp(.7rem,2.5vh,2rem);color:var(--ink);font-weight:700}.fine{font-size:clamp(.65rem,.95vw,.9rem);margin-top:clamp(.5rem,1.3vh,1rem)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}.visible .reveal{opacity:1;transform:translateY(0)}.visible .reveal:nth-child(2){transition-delay:.1s}.visible .reveal:nth-child(3){transition-delay:.2s}
+nav{position:fixed;right:clamp(.5rem,2vw,2rem);top:50%;display:grid;gap:.45rem;z-index:5}.dot{width:.5rem;height:.5rem;border:0;border-radius:50%;background:#a5b3a7;cursor:pointer}.dot.active{background:#d4b870;transform:scale(1.5)}#progress{position:fixed;top:0;left:0;height:3px;background:#d4b870;z-index:10;transition:width .35s}
+@media(max-width:700px){.cards,.steps{grid-template-columns:1fr 1fr}.card,.step{min-height:0}.cards{margin-top:1rem}.card:nth-child(3){grid-column:span 2}h1,h2{max-width:95vw}.slide{padding:.8rem 1rem}.kicker{margin-bottom:.45rem}}
+@media(max-height:700px){.card{min-height:0;padding:.7rem}.step{min-height:0;padding:.7rem}.step h3{margin:.5rem 0}.cards,.steps{margin-top:.7rem}.lead{margin-top:.5rem}}
+@media(max-height:500px){.card p,.step p{font-size:clamp(.6rem,.9vw,.8rem)}}
+@media print{html{scroll-snap-type:none}.slide{height:100vh;page-break-after:always}nav,#progress{display:none}.reveal{opacity:1;transform:none}}
+</style></head><body><div id="progress"></div><nav aria-label="Slides"></nav>
+<section class="slide dark" id="s1"><header><span>Boundary / ICC × Ignyte</span><span>Vision</span></header><main><div class="kicker reveal">Prototype track / women’s sport visibility</div><h1 class="reveal">Make more women’s cricket performances visible.</h1><p class="lead reveal">Boundary helps editors spot performances that may be under-covered, make a factual story with athlete permission, and see whether fans respond.</p><div class="trail reveal">Discover → Check → Approve → Learn</div></main><footer><span>Jafer Mohammed · Sumayya</span><span>01 / 05</span></footer></section>
+<section class="slide light" id="s2"><header><span>Boundary / ICC × Ignyte</span><span>ICC fit</span></header><main><div class="kicker reveal">The gap Boundary addresses</div><h2 class="reveal">ICC reaches fans. Boundary helps editors decide who gets seen.</h2><p class="lead reveal">ICC already invests in creators, multilingual coverage and fan tools. Boundary adds an editorial decision layer for women’s cricket—not another fan chatbot or content feed.</p><div class="cards"><div class="card reveal"><small>01</small><h3>SPOT</h3><p>Compare match performance with existing exposure. Show editors who merits a closer look.</p></div><div class="card reveal"><small>02</small><h3>RESPECT</h3><p>Check source facts and permission before a human approves a story.</p></div><div class="card reveal"><small>03</small><h3>LEARN</h3><p>Track whether a published story prompts follow, learn or watch interest.</p></div></div></main><footer><span>For ICC editorial teams and member bodies</span><span>02 / 05</span></footer></section>
+<section class="slide light" id="s3"><header><span>Boundary / ICC × Ignyte</span><span>Prototype</span></header><main><div class="kicker reveal">Try the public demo</div><h2 class="reveal">Four decisions. One accountable story.</h2><p class="lead reveal">A live browser prototype using fictional match and audience data.</p><div class="steps"><div class="step reveal"><b>1</b><h3>FIND</h3><p>The coverage score suggests an editor’s shortlist—not a verdict on talent.</p></div><div class="step reveal"><b>2</b><h3>CHECK</h3><p>Drafts in English, Arabic and Hindi use exact scorecard facts.</p></div><div class="step reveal"><b>3</b><h3>APPROVE</h3><p>A human approves before fans see the story.</p></div><div class="step reveal"><b>4</b><h3>LEARN</h3><p>See demo fan interest; withdrawal removes the story.</p></div></div></main><footer><span>boundary.aqionlabs.com/web/</span><span>03 / 05</span></footer></section>
+<section class="slide light" id="s4"><header><span>Boundary / ICC × Ignyte</span><span>Evidence</span></header><main><div class="kicker reveal">What works today</div><h2 class="reveal">The checks are built into the workflow.</h2><div class="cards"><div class="card reveal"><small>01</small><h3>CHECKABLE FACTS</h3><p>Every draft shows its source ID and match facts.</p></div><div class="card reveal"><small>02</small><h3>EDITOR IN CONTROL</h3><p>Approval is required before the fan preview.</p></div><div class="card reveal"><small>03</small><h3>PERMISSION CAN CHANGE</h3><p>Withdrawal removes a story from fan view.</p></div></div><p class="fine reveal">Prototype limits: fictional records, simulated permission, template copy. No ICC integration, live AI model, or real-world impact is claimed.</p></main><footer><span>Working public prototype</span><span>04 / 05</span></footer></section>
+<section class="slide light" id="s5"><header><span>Boundary / ICC × Ignyte</span><span>Pilot ask</span></header><main><div class="kicker reveal">A small, testable next step</div><h2 class="reveal">Let’s test Boundary with one women’s tournament.</h2><p class="lead reveal">We are asking an ICC or member-body editorial partner to help define:</p><div class="cards"><div class="card reveal"><small>01</small><h3>THE INPUTS</h3><p>Permitted scorecards, athlete permission rules and existing channel data.</p></div><div class="card reveal"><small>02</small><h3>THE TEST</h3><p>Two editors try Boundary alongside their current workflow.</p></div><div class="card reveal"><small>03</small><h3>THE DECISION</h3><p>Compare who receives coverage, fan response, accuracy and editor time.</p></div></div><p class="note reveal">If it helps, expand. If it does not, learn why.</p><p class="fine reveal">Jafer Mohammed — Founder & CEO, AqionLabs · Sumayya — Chief of Marketing. Proposed pilot only; no ICC partnership or measured uplift is claimed.</p></main><footer><span>Prototype track</span><span>05 / 05</span></footer></section>
+<script>
+/* Presentation controller: keyboard, wheel, touch, dots, and progress. */
+class SlidePresentation{constructor(){this.slides=[...document.querySelectorAll(".slide")];this.nav=document.querySelector("nav");this.progress=document.querySelector("#progress");this.current=0;this.busy=false;this.slides.forEach((s,i)=>{const b=document.createElement("button");b.className="dot";b.setAttribute("aria-label","Go to slide "+(i+1));b.onclick=()=>this.go(i);this.nav.appendChild(b)});this.dots=[...this.nav.children];this.obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");if(e.intersectionRatio>.5){this.current=this.slides.indexOf(e.target);this.sync()}}})},{threshold:[.2,.55]});this.slides.forEach(s=>this.obs.observe(s));document.addEventListener("keydown",e=>{if(["ArrowRight","ArrowDown","PageDown"," "].includes(e.key)){e.preventDefault();this.go(this.current+1)}if(["ArrowLeft","ArrowUp","PageUp"].includes(e.key)){e.preventDefault();this.go(this.current-1)}});let y=0;document.addEventListener("touchstart",e=>y=e.touches[0].clientY,{passive:true});document.addEventListener("touchend",e=>{const d=y-e.changedTouches[0].clientY;if(Math.abs(d)>45)this.go(this.current+(d>0?1:-1))},{passive:true});document.addEventListener("wheel",e=>{if(Math.abs(e.deltaY)<20||this.busy)return;this.busy=true;this.go(this.current+(e.deltaY>0?1:-1));setTimeout(()=>this.busy=false,650)},{passive:true});this.sync()}go(i){this.current=Math.max(0,Math.min(this.slides.length-1,i));this.slides[this.current].scrollIntoView({behavior:"smooth",block:"start"});this.sync()}sync(){this.dots.forEach((d,i)=>d.classList.toggle("active",i===this.current));this.progress.style.width=((this.current+1)/this.slides.length*100)+"%"}}new SlidePresentation();
+</script></body></html>
