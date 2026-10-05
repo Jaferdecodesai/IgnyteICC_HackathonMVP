@@ -39,4 +39,4 @@ Run it under a service manager and reverse proxy only after configuring the publ
 
 ## Repository contents excluded from hosting
 
-The demonstration SQLite database, Python caches, browser QA evidence, editable narration audio and generated submission ZIP are ignored. The pitch, summary and short demo video remain in the private repository for the submission owner.
+The demonstration SQLite database, Python caches, browser QA evidence, editable narration audio and generated submission ZIP are ignored. The root `.htaccess` allowlist restricts HTTP access to the static prototype assets, pitch, summary and short demo video; the Git checkout still contains source and working documents. Verify the restriction after each deployment. The pitch, summary and video remain accessible for judges.

@@ -1,0 +1,7 @@
+# Serve only the judge-facing static prototype and submission artifacts.
+# The Git checkout also contains source code and internal submission notes.
+Options -Indexes
+RewriteEngine On
+RewriteRule ^$ - [L]
+RewriteRule ^(?:index\.html|web/?|web/(?:index\.html|app\.js|static-engine\.js|styles\.css)|Boundary-(?:Demo\.mp4|Pitch\.pdf|Summary\.pdf)|\.well-known/.*)$ - [L]
+RewriteRule ^ - [F,L]

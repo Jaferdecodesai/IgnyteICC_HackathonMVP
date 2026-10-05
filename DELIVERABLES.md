@@ -20,4 +20,4 @@ SHA-256 of final portal artifacts:
 2686c36d89ba4bd1d993cec6fc9f1761d2ad7456a2fc14b93d098018f93cf67c  Boundary-Demo.mp4
 ```
 
-The video is a narrated sequence of actual local screenshots, not a live screen recording. Source code and datasets remain local. No judge-accessible video URL or Ignyte submission receipt exists. Confirm current portal requirements after sign-in.
+The video is a narrated sequence of actual local screenshots, not a live screen recording. The static prototype and video are judge-accessible at https://boundary.aqionlabs.com/web/ and https://boundary.aqionlabs.com/Boundary-Demo.mp4. The hosted video and PDFs matched the local SHA-256 hashes on 5 October 2026. Source code remains in the private GitHub repository; no Ignyte submission receipt exists. Confirm current portal requirements after sign-in.

@@ -2,7 +2,7 @@
 
 An athlete-permission-led editorial desk that finds overlooked women’s-sport performances, assembles source-linked multilingual stories, requires editorial approval, and records local fan intent.
 
-**Working competition prototype, not a deployed AI product.** All starting athletes, teams, scores, impressions and permissions are fictional. English, Arabic and Hindi drafts use deterministic local templates. No external network calls, API keys, ICC feeds, model inference, subscriptions or publishing services are used by the app.
+**Working competition prototype, deployed as a static browser demo at https://boundary.aqionlabs.com/web/.** All starting athletes, teams, scores, impressions and permissions are fictional. English, Arabic and Hindi drafts use deterministic local templates. No external network calls, API keys, ICC feeds, model inference, subscriptions or publishing services are used by the app.
 
 ## Run
 
@@ -57,4 +57,4 @@ Each record requires `id`, `name`, `team`, `role` strings; `runs`, `balls`, `wic
 - `build_assets.py`: editable document-generation source; ReportLab/Pillow needed to regenerate PDFs.
 - `evidence/`: actual browser captures and visual QA outputs.
 
-No existing Canvas file was available to edit. New local artifacts are provided. No entry has been uploaded or submitted. A judge-accessible video URL remains an owner action because this delivery is fully local.
+No existing Canvas file was available to edit. New local artifacts are provided. No entry has been uploaded or submitted. The demo video is accessible at https://boundary.aqionlabs.com/Boundary-Demo.mp4; the owner must confirm that this link is acceptable to the Ignyte portal and submit the entry.

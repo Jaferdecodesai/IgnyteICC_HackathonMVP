@@ -11,10 +11,10 @@ Evidence snapshot: 5 October 2026, Asia/Dubai. This file distinguishes completed
 | Problem, solution and impact | Verified | Slides 1–2 and 5; one-page `Boundary-Summary.pdf` |
 | Prototype/demo evidence | Verified | Slides 3–4 and `Boundary-Demo.mp4` |
 | Video no longer than three minutes | Verified | 100.438 seconds; H.264 video and AAC audio |
-| File-size limit | Verified against the previously inspected 15 MB portal limit | Pitch 1,206,127 bytes; video 2,015,382 bytes; summary 44,153 bytes |
+| File-size limit | Verified against the previously inspected 15 MB portal limit | Pitch 1,206,127 bytes; video 2,361,126 bytes; summary 44,153 bytes |
 | Rendered visual QA | Verified | All five current pitch pages, summary, browser flow and video key frames inspected |
 | Workflow correctness | Verified | 8 Python workflow tests passed; JavaScript syntax checks passed; browser-local generate → approve → fan action → withdrawal flow passed |
-| Static Hostinger compatibility | Verified locally | Repository-root redirect and browser-local fallback loaded from a plain static HTTP server; no API key or Python runtime required |
+| Static Hostinger deployment | Verified publicly on 5 October 2026 | https://boundary.aqionlabs.com/web/; generate → approve → fan action → withdrawal checked in browser; no API key or Python runtime required |
 | Remote source repository | Verified | Private GitHub repository `Jaferdecodesai/Boundary_ICC_Ignyte_Hackathon`, branch `main` |
 | Data and claim boundaries | Documented | `ARCHITECTURE.md`, `RESEARCH_AND_PILOT.md`, `PORTAL_SUBMISSION_COPY.md` |
 
@@ -31,12 +31,12 @@ Evidence snapshot: 5 October 2026, Asia/Dubai. This file distinguishes completed
 
 ## Required owner actions before submission
 
-1. Deploy `main` through Hostinger and verify the public prototype URL. For standard Web/Cloud hosting, follow `HOSTINGER_DEPLOYMENT.md` and leave Hostinger's install path empty.
-2. Confirm these judge-facing URLs return HTTP 200 without login:
-   - `https://<hostinger-domain>/`
-   - `https://<hostinger-domain>/Boundary-Demo.mp4`
-   - `https://<hostinger-domain>/Boundary-Pitch.pdf`
-   Run `python3 verify_deployment.py https://<hostinger-domain>/` for the automated accessibility, redirect, MIME-type and file-signature checks.
+1. Public deployment is verified at https://boundary.aqionlabs.com/web/. The site root, prototype, browser assets, video and both PDFs passed `python3 verify_deployment.py https://boundary.aqionlabs.com/` on 5 October 2026. HTTP 200/206 responses were returned without login, and the hosted video/PDF hashes matched the local submission files.
+2. Use these judge-facing URLs:
+   - https://boundary.aqionlabs.com/web/
+   - https://boundary.aqionlabs.com/Boundary-Demo.mp4
+   - https://boundary.aqionlabs.com/Boundary-Pitch.pdf
+   - https://boundary.aqionlabs.com/Boundary-Summary.pdf
 3. Confirm Jafer Mohammed's and Sumaiyya Sulaiman's actual roles/contributions, that the required female-contributor condition is satisfied, and that each required participant registration exists. No gender, leadership or contribution claim is inferred from names.
 4. Resolve the apparent tension between the rules' external-sharing restriction and the required judge-accessible video URL. Use only an organizer-permitted URL. Keep the GitHub repository private unless the organizer explicitly permits publication.
 5. Sign in to Ignyte, recheck the live cutoff time/timezone and current upload fields, then upload the five-slide pitch and paste the permitted video URL.
@@ -44,8 +44,7 @@ Evidence snapshot: 5 October 2026, Asia/Dubai. This file distinguishes completed
 
 ## Current blockers to a verified submitted entry
 
-- Hostinger domain and successful live deployment are not yet known.
-- A judge-accessible, organizer-permitted video URL is not yet known.
+- The Hostinger site and direct video URL are live, but portal acceptance of the video hosting choice has not been confirmed.
 - Team roles, contributions, registration and female-contributor eligibility are not yet confirmed in supplied evidence.
 - The live competition page currently redirects to Ignyte sign-in, so the authenticated cutoff and submission receipt cannot be verified here.
 - No original ICC Canvas/Canva/Figma source was supplied. The pitch and summary are newly created artifacts rather than edits to an attached Canvas.
