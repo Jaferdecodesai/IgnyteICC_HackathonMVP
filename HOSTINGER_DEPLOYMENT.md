@@ -23,6 +23,8 @@ python3 verify_deployment.py https://your-domain.example/
 
 It checks the site root, browser-session prototype assets, direct MP4 demo URL, both PDFs, response types, off-site/login redirects and the 15 MB pitch limit. A passing check does not replace the final visual walkthrough or Ignyte submission receipt.
 
+After a Git deployment, Hostinger may serve an older cached response at an unchanged URL. For the October 2026 submission, use `?v=20261005b` on judge-facing links and compare the returned artifact hashes with `DELIVERABLES.md` before submission.
+
 ## Full Python/SQLite mode: Hostinger VPS only
 
 Hostinger Web and Cloud plans do not run Python applications. A VPS is required for `server.py`. The included server is a transparent competition prototype, not a hardened multi-tenant production service.

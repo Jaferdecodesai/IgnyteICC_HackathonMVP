@@ -36,7 +36,7 @@ def same_site(expected, actual):
     return left == right
 
 
-def check(base_url):
+def check(base_url, version=None):
     targets = {
         "site root": ("", "text/html"),
         "prototype": ("web/", "text/html"),
@@ -52,6 +52,8 @@ def check(base_url):
     results = {}
     for name, (path, expected_type) in targets.items():
         url = urljoin(base_url, path)
+        if version:
+            url += f"?v={version}"
         try:
             result = fetch(url)
             results[name] = result
@@ -97,6 +99,7 @@ def check(base_url):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("url", help="HTTPS site root, for example https://boundary.example.com/")
+    parser.add_argument("--version", help="Optional cache-busting release label for every checked URL")
     parser.add_argument("--allow-loopback", action="store_true", help="Allow localhost for repository smoke tests only")
     args = parser.parse_args()
     parsed = urlparse(args.url)
@@ -104,7 +107,7 @@ def main():
     if parsed.scheme != "https" and not (args.allow_loopback and parsed.scheme == "http" and is_loopback):
         parser.error("Use an HTTPS public URL. --allow-loopback permits HTTP only for localhost smoke tests.")
     base_url = args.url if args.url.endswith("/") else args.url + "/"
-    sys.exit(check(base_url))
+    sys.exit(check(base_url, args.version))
 
 
 if __name__ == "__main__":

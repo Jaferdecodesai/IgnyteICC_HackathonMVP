@@ -30,8 +30,8 @@ With permission from an ICC or member-body partner, use licensed scorecards and 
 
 - Pitch deck: `Boundary-Pitch.pdf` (five slides; about 1.2 MB).
 - Separate one-page summary, if the portal accepts one: `Boundary-Summary.pdf`.
-- Video demo URL: https://boundary.aqionlabs.com/Boundary-Demo.mp4 (verified accessible without sign-in on 5 October 2026; confirm portal acceptance of this hosting choice).
-- Live prototype URL: https://boundary.aqionlabs.com/web/ (verified working browser flow on 5 October 2026).
+- Video demo URL: https://boundary.aqionlabs.com/Boundary-Demo.mp4?v=20261005b (versioned link avoids an older cached video; confirm portal acceptance of this hosting choice).
+- Live prototype URL: https://boundary.aqionlabs.com/web/?v=20261005b (versioned link avoids an older cached page).
 - Team: Jafer Mohammed — Founder & CEO, AqionLabs; Sumayya — Chief of Marketing. Confirm the required female-contributor eligibility and registrations before entering.
 - Confirm current deadline, file size and terms after sign-in. The public challenge page redirected to login on 5 October 2026.
 
