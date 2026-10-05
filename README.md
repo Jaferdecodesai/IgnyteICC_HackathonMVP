@@ -51,6 +51,7 @@ Each record requires `id`, `name`, `team`, `role` strings; `runs`, `balls`, `wic
 - `ARCHITECTURE.md`: contracts, formula, limits and production path.
 - `RESEARCH_AND_PILOT.md`: sources, differentiation, proposed validation and business model.
 - `SUBMISSION_CHECKLIST.md`: remaining owner-only submission actions.
+- `COMPLETION_AUDIT.md`: requirement-by-requirement evidence and unresolved submission gates.
 - `build_assets.py`: editable document-generation source; ReportLab/Pillow needed to regenerate PDFs.
 - `evidence/`: actual browser captures and visual QA outputs.
 
