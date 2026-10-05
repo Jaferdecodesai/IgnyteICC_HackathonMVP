@@ -1,0 +1,24 @@
+# Submission handoff — not yet submitted
+
+Team names provided: **Jafer Mohammed and Sumaiyya Sulaiman**. Do not infer leadership, gender, roles or eligibility solely from names. Confirm the required female contributor and describe both members’ actual work before entry. Do not select the all-female category without eligibility.
+
+## Local deliverables
+
+See `README.md`, pitch PDF, summary PDF, source files, narrated demo and evidence captures. The prototype is fully local by request. It demonstrates engineering and workflow; it does not demonstrate live generative AI, ICC integration, production scale, users or outcomes.
+
+## Owner actions before submission
+
+1. Sign in to the registered Ignyte account and verify the live deadline/cutoff timezone, allowed track and upload limits. User-provided deadline is 5 October 2026; no exact cutoff time was supplied.
+2. Confirm team eligibility, actual roles/contributions and registration. Use one entry only. No partnership or women-led status is claimed.
+3. Review wording and demo; obtain fluent review before presenting Arabic/Hindi as production-ready.
+4. Arrange an organizer-permitted, judge-accessible video URL for `Boundary-Demo.mp4`. The file is currently local only. Do not expose the development server. Check the competition’s external-sharing restriction before choosing hosting; ask the organizer if the required video URL and restriction conflict.
+5. Upload the five-slide pitch and provide the video URL in the required field. A one-page summary is also supplied. If only one file is accepted, the five-slide pitch includes the solution summary on slide 1. Do not append pages beyond the five-slide limit.
+6. Review rules/licence/eligibility, then personally authorize final submission and verify the receipt. Nothing has been submitted by this agent.
+
+## Source document caveat
+
+The original request mentioned an attached Canvas, but no ICC Canvas source was available in this task. Existing unrelated ElevenLabs files were not modified. The Boundary pitch and summary are new artifacts, not an edited source Canvas. Supply the exact Canvas if its format is mandatory.
+
+## Software and rights inventory
+
+Application: Python standard library (PSF licence), SQLite (public domain), browser platform APIs. No paid service needed. Build-only tooling uses ReportLab, Pillow, ffmpeg, local macOS speech synthesis and bundled open fonts; these tools are not shipped in the source package. Source font licence notices are in the installed canvas-design font directory. Before commercial redistribution, audit all tooling/assets and confirm permitted font/voice use. No third-party logos, athlete photographs, footage or proprietary sports feeds are included. This inventory is not legal advice or a legal ownership determination.

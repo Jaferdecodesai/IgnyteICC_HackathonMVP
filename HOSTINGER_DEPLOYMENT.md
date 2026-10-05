@@ -1,0 +1,34 @@
+# Hostinger deployment
+
+Boundary supports two private-repository deployment paths. Both remain fully local: no external AI API, analytics service, account system or live ICC feed is used.
+
+## Recommended for a public prototype: Web or Cloud hosting
+
+This path is static and works with Hostinger's hPanel Git deployment. The workflow runs in the visitor's browser and saves demonstration state in that browser's `localStorage`. Visitors do not share a database. Clearing site data resets the session.
+
+1. In this GitHub repository, open **Settings → Deploy keys → Add deploy key**.
+2. In Hostinger hPanel, open **Websites → Manage → Git** and generate/copy the SSH public key for the site.
+3. Add that public key to this repository as a read-only deploy key. Do not enable write access.
+4. In Hostinger's Git screen, use `git@github.com:jafernazeer/Boundary_ICC_Ignyte_Hackathon.git`, branch `main`, and the website root as the install path.
+5. Deploy. The repository-root `index.html` opens the static app in `web/`.
+6. Enable Hostinger auto-deployment only if desired. Treat the webhook URL as a secret.
+
+After deployment, verify: Coverage desk loads; a story can be generated and approved; Fan view records an action; Impact exports `boundary-evidence.json`; refreshing preserves the browser-local session.
+
+## Full Python/SQLite mode: Hostinger VPS only
+
+Hostinger Web and Cloud plans do not run Python applications. A VPS is required for `server.py`. The included server is a transparent competition prototype, not a hardened multi-tenant production service.
+
+```sh
+git clone git@github.com:jafernazeer/Boundary_ICC_Ignyte_Hackathon.git /opt/boundary
+sudo install -d -o www-data -g www-data /var/lib/boundary
+cd /opt/boundary
+python3 -m unittest -v
+sudo -u www-data python3 server.py --port 8097 --db /var/lib/boundary/boundary.sqlite3
+```
+
+Run it under a service manager and reverse proxy only after configuring the public origin/host checks. Do not expose port 8097 directly. The static deployment above is the safer judge-facing path because it has no shared writable server state.
+
+## Repository contents excluded from hosting
+
+The demonstration SQLite database, Python caches, browser QA evidence, editable narration audio and generated submission ZIP are ignored. The pitch, summary and short demo video remain in the private repository for the submission owner.
