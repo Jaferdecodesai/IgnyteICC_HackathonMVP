@@ -9,7 +9,7 @@ This path is static and works with Hostinger's hPanel Git deployment. The workfl
 1. In this GitHub repository, open **Settings → Deploy keys → Add deploy key**.
 2. In Hostinger hPanel, open **Websites → Manage → Git** and generate/copy the SSH public key for the site.
 3. Add that public key to this repository as a read-only deploy key. Do not enable write access.
-4. In Hostinger's Git screen, use `git@github.com:Jaferdecodesai/Boundary_ICC_Ignyte_Hackathon.git`, branch `main`, and the website root as the install path.
+4. In Hostinger's Git screen, use `git@github.com:Jaferdecodesai/Boundary_ICC_Ignyte_Hackathon.git`, branch `main`, and leave the install path empty so Hostinger deploys to the website root (`public_html`).
 5. Deploy. The repository-root `index.html` opens the static app in `web/`.
 6. Enable Hostinger auto-deployment only if desired. Treat the webhook URL as a secret.
 
