@@ -9,7 +9,7 @@ This path is static and works with Hostinger's hPanel Git deployment. The workfl
 1. In this GitHub repository, open **Settings → Deploy keys → Add deploy key**.
 2. In Hostinger hPanel, open **Websites → Manage → Git** and generate/copy the SSH public key for the site.
 3. Add that public key to this repository as a read-only deploy key. Do not enable write access.
-4. In Hostinger's Git screen, use `git@github.com:jafernazeer/Boundary_ICC_Ignyte_Hackathon.git`, branch `main`, and the website root as the install path.
+4. In Hostinger's Git screen, use `git@github.com:Jaferdecodesai/Boundary_ICC_Ignyte_Hackathon.git`, branch `main`, and the website root as the install path.
 5. Deploy. The repository-root `index.html` opens the static app in `web/`.
 6. Enable Hostinger auto-deployment only if desired. Treat the webhook URL as a secret.
 
@@ -20,7 +20,7 @@ After deployment, verify: Coverage desk loads; a story can be generated and appr
 Hostinger Web and Cloud plans do not run Python applications. A VPS is required for `server.py`. The included server is a transparent competition prototype, not a hardened multi-tenant production service.
 
 ```sh
-git clone git@github.com:jafernazeer/Boundary_ICC_Ignyte_Hackathon.git /opt/boundary
+git clone git@github.com:Jaferdecodesai/Boundary_ICC_Ignyte_Hackathon.git /opt/boundary
 sudo install -d -o www-data -g www-data /var/lib/boundary
 cd /opt/boundary
 python3 -m unittest -v
