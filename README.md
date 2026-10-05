@@ -33,6 +33,8 @@ node --check web/app.js
 node --check web/static-engine.js
 ```
 
+After Hostinger deployment, run `python3 verify_deployment.py https://your-domain.example/` to confirm the public prototype, direct video and submission PDFs are reachable without login.
+
 Tests use temporary databases; they do not alter your demonstration session. Browser QA captures of the primary flow are in `evidence/`.
 
 ## Import

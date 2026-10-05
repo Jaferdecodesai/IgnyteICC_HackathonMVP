@@ -15,6 +15,14 @@ This path is static and works with Hostinger's hPanel Git deployment. The workfl
 
 After deployment, verify: Coverage desk loads; a story can be generated and approved; Fan view records an action; Impact exports `boundary-evidence.json`; refreshing preserves the browser-local session.
 
+Run the automated judge-accessibility check against the final domain:
+
+```sh
+python3 verify_deployment.py https://your-domain.example/
+```
+
+It checks the site root, browser-local prototype assets, direct MP4 demo URL, both PDFs, response types, off-site/login redirects and the 15 MB pitch limit. A passing check does not replace the final visual walkthrough or Ignyte submission receipt.
+
 ## Full Python/SQLite mode: Hostinger VPS only
 
 Hostinger Web and Cloud plans do not run Python applications. A VPS is required for `server.py`. The included server is a transparent competition prototype, not a hardened multi-tenant production service.

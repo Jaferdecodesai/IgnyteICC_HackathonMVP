@@ -36,6 +36,7 @@ Evidence snapshot: 5 October 2026, Asia/Dubai. This file distinguishes completed
    - `https://<hostinger-domain>/`
    - `https://<hostinger-domain>/Boundary-Demo.mp4`
    - `https://<hostinger-domain>/Boundary-Pitch.pdf`
+   Run `python3 verify_deployment.py https://<hostinger-domain>/` for the automated accessibility, redirect, MIME-type and file-signature checks.
 3. Confirm Jafer Mohammed's and Sumaiyya Sulaiman's actual roles/contributions, that the required female-contributor condition is satisfied, and that each required participant registration exists. No gender, leadership or contribution claim is inferred from names.
 4. Resolve the apparent tension between the rules' external-sharing restriction and the required judge-accessible video URL. Use only an organizer-permitted URL. Keep the GitHub repository private unless the organizer explicitly permits publication.
 5. Sign in to Ignyte, recheck the live cutoff time/timezone and current upload fields, then upload the five-slide pitch and paste the permitted video URL.
