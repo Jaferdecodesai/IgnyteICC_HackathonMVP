@@ -6,7 +6,7 @@ Built and checked on 5 October 2026 (Asia/Dubai).
 |---|---|---|
 | `Boundary-Pitch.pdf` | Portal deck; 5 slides | 1,206,127 bytes; all five pages rendered and reviewed; text extracted |
 | `Boundary-Summary.pdf` | One-page summary | 44,153 bytes; rendered and reviewed |
-| `Boundary-Demo.mp4` | Narrated prototype walkthrough | 100.438 seconds, 2,015,382 bytes; H.264 video + AAC audio; key frames visually checked |
+| `Boundary-Demo.mp4` | Narrated prototype walkthrough | 100.438 seconds, 2,361,126 bytes; H.264 video + AAC audio; natural Indian-English female narration; key frames visually checked |
 | `server.py`, `engine.py`, `web/` | Local working prototype | launched at 127.0.0.1:8097 and exercised in the browser |
 | `test_engine.py` | Workflow tests | 8 passed on 5 October 2026 |
 | `build_assets.py` | Editable layout source | regenerates PDF pitch, summary and walkthrough frames |
@@ -17,7 +17,7 @@ SHA-256 of final portal artifacts:
 ```text
 0a1b6d61bac8a29decb907ebe2be4ad60d730fb5828ecdf993d07b9eeec6a790  Boundary-Pitch.pdf
 245a57e7b666cf66a81414009b5967ed99be67cd5ec663df0839493691d74e75  Boundary-Summary.pdf
-f6a1a313e0ad8eac03f701a816dba0b594d4196047add7a3e4a3d43d676e45aa  Boundary-Demo.mp4
+2686c36d89ba4bd1d993cec6fc9f1761d2ad7456a2fc14b93d098018f93cf67c  Boundary-Demo.mp4
 ```
 
 The video is a narrated sequence of actual local screenshots, not a live screen recording. Source code and datasets remain local. No judge-accessible video URL or Ignyte submission receipt exists. Confirm current portal requirements after sign-in.
