@@ -2,7 +2,7 @@
 
 An athlete-permission-led editorial desk that finds overlooked women’s-sport performances, assembles source-linked multilingual stories, requires editorial approval, and records demo fan intent.
 
-**Working competition prototype, deployed as a static browser demo at https://boundary.aqionlabs.com/web/.** All starting athletes, teams, scores, impressions and permissions are fictional. English, Arabic and Hindi drafts use deterministic templates. No external network calls, API keys, ICC feeds, model inference, subscriptions or publishing services are used by the app.
+**Working competition prototype, deployed as a static browser demo at https://boundary.aqionlabs.com/web/?v=93da293c.** All starting athletes, teams, scores, impressions and permissions are fictional. English, Arabic and Hindi drafts use deterministic templates. No external network calls, API keys, ICC feeds, model inference, subscriptions or publishing services are used by the app.
 
 ## Run
 
