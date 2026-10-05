@@ -17,4 +17,4 @@ The submission uses five restrained landscape pages. The first establishes purpo
 - Public static deployment: vanilla JavaScript browser demo; Python and SQLite provide a development mode. No model credentials, telemetry or publishing.
 - Runtime is a bounded workflow, not autonomous multi-agent execution. “Agentic” architecture is a future option only where it adds tested value.
 - Canvas source was not supplied. These are new editable submission assets, not an update to an existing Canvas document.
-- Team roles supplied: Jafer Mohammed — Founder & CEO, Aqionlabs.ai; Sumaiyya Sulaiman — Marketing Head. Confirm contribution descriptions, eligibility and registration before submission.
+- Team roles supplied: Jafer Mohammed — Founder and CEO, Aqionlabs.ai; Sumaiyya Sulaiman — Marketing Head. Confirm contribution descriptions, eligibility and registration before submission.

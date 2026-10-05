@@ -1,6 +1,6 @@
 # Submission handoff — not yet submitted
 
-Team information provided: **Jafer Mohammed — Founder & CEO, Aqionlabs.ai; Sumaiyya Sulaiman — Marketing Head**. Confirm the required female contributor and each participant’s registration before entry. Do not select the all-female category without eligibility.
+Team information provided: **Jafer Mohammed — Founder and CEO, Aqionlabs.ai; Sumaiyya Sulaiman — Marketing Head**. Confirm the required female contributor and each participant’s registration before entry. Do not select the all-female category without eligibility.
 
 ## Submission deliverables
 
@@ -11,7 +11,7 @@ See `README.md`, pitch PDF, summary PDF, source files, narrated demo and evidenc
 1. Sign in to the registered Ignyte account and verify the live deadline/cutoff timezone, allowed track and upload limits. User-provided deadline is 5 October 2026; no exact cutoff time was supplied.
 2. Confirm team eligibility, actual roles/contributions and registration. Use one entry only. No partnership or women-led status is claimed.
 3. Review wording and demo; obtain fluent review before presenting Arabic/Hindi as production-ready.
-4. Use the versioned judge-accessible video URL https://boundary.aqionlabs.com/Boundary-Demo.mp4?v=20261005c for `Boundary-Demo.mp4`. Confirm the portal accepts this hosting choice under the competition’s external-sharing restriction; ask the organizer if the required video URL and restriction conflict.
+4. Use the versioned judge-accessible video URL https://boundary.aqionlabs.com/Boundary-Demo.mp4?v=20261005d for `Boundary-Demo.mp4`. Confirm the portal accepts this hosting choice under the competition’s external-sharing restriction; ask the organizer if the required video URL and restriction conflict.
 5. Upload the five-slide pitch and provide the video URL in the required field. A one-page summary is also supplied. If only one file is accepted, the five-slide pitch includes the solution summary on slide 1. Do not append pages beyond the five-slide limit.
 6. Review rules/licence/eligibility, then personally authorize final submission and verify the receipt. Nothing has been submitted by this agent.
 
