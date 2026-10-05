@@ -1,6 +1,6 @@
 # Boundary completion audit
 
-Evidence snapshot: 5 October 2026, Asia/Dubai. This file distinguishes completed build evidence from actions that require the submission owner, an authenticated account, or organizer clarification.
+Evidence snapshot: 6 October 2026, Asia/Dubai. This file distinguishes completed build evidence from actions that require the submission owner, an authenticated account, or organizer clarification.
 
 ## Build and package evidence
 
@@ -14,7 +14,7 @@ Evidence snapshot: 5 October 2026, Asia/Dubai. This file distinguishes completed
 | File-size limit | Verified against the previously inspected 15 MB portal limit | Pitch 1,206,005 bytes; video 3,395,936 bytes; summary 44,077 bytes |
 | Rendered visual QA | Verified | All five current pitch pages, summary, editable Figma deck and HTML final slide inspected; video duration and tracks checked |
 | Workflow correctness | Verified | 8 Python workflow tests passed; JavaScript syntax checks passed; browser-session generate → approve → fan action → withdrawal flow passed |
-| Static Hostinger deployment | Updated artifacts verified publicly on 5 October 2026 | Versioned video, pitch PDF, summary PDF and HTML pitch hashes matched local files; video served as `video/mp4` |
+| Static Hostinger deployment | Updated artifacts verified publicly on 6 October 2026 | Versioned video, pitch PDF, summary PDF and HTML pitch hashes matched local files; video served as `video/mp4` |
 | Remote source repository | Verified | Private GitHub repository `Jaferdecodesai/Boundary_ICC_Ignyte_Hackathon`, branch `main` |
 | Data and claim boundaries | Documented | `ARCHITECTURE.md`, `RESEARCH_AND_PILOT.md`, `PORTAL_SUBMISSION_COPY.md` |
 
@@ -31,7 +31,7 @@ Evidence snapshot: 5 October 2026, Asia/Dubai. This file distinguishes completed
 
 ## Required owner actions before submission
 
-1. The revised video, PDFs and HTML pitch were fetched from their versioned Hostinger URLs on 5 October 2026; their SHA-256 hashes matched the local artifacts. Standard unversioned URLs may remain cached briefly.
+1. The revised video, PDFs and HTML pitch were fetched from their versioned Hostinger URLs on 6 October 2026; their SHA-256 hashes matched the local artifacts. Standard unversioned URLs may remain cached briefly.
 2. Use these judge-facing URLs:
    - https://boundary.aqionlabs.com/web/?v=93da293c
    - https://boundary.aqionlabs.com/Boundary-Demo.mp4?v=bf50674

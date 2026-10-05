@@ -1,6 +1,6 @@
 # Boundary submission package
 
-Built and checked on 5 October 2026 (Asia/Dubai).
+Final revision checked on 6 October 2026 (Asia/Dubai).
 
 | Artifact | Purpose | Verified |
 |---|---|---|
@@ -11,7 +11,7 @@ Built and checked on 5 October 2026 (Asia/Dubai).
 | `Boundary-Demo.mp4` | Narrated prototype walkthrough | 133.407 seconds, 3,395,936 bytes; H.264 video + AAC audio from the supplied recording |
 | `Boundary-Narration.mp3` | Supplied voice source | 133.407 seconds; preserved unchanged for reproducible edits |
 | `server.py`, `engine.py`, `web/` | Working prototype | publicly hosted browser demo; development mode also exercised |
-| `test_engine.py` | Workflow tests | 8 passed on 5 October 2026 |
+| `test_engine.py` | Workflow tests | 8 passed on 6 October 2026 |
 | `build_assets.py` | Editable layout source | regenerates PDF pitch, summary and walkthrough frames |
 | `evidence/` | Browser screenshots | coverage, draft, approval, fan, impact, Arabic RTL, takedown and mobile |
 
@@ -24,4 +24,4 @@ SHA-256 of final portal artifacts:
 b54e222c4dc966449a525f9aa053a32d240d1a300954a52ba9443a2d3376e864  Boundary-Narration.mp3
 ```
 
-The video is a narrated sequence of actual prototype screenshots, not a live screen recording. The public demo is at https://boundary.aqionlabs.com/web/. The versioned hosted video, PDFs and HTML pitch matched the local files by SHA-256 on 5 October 2026. Source code remains in the private GitHub repository; no Ignyte submission receipt exists. Confirm current portal requirements after sign-in.
+The video is a narrated sequence of actual prototype screenshots, not a live screen recording. The public demo is at https://boundary.aqionlabs.com/web/. The versioned hosted video, PDFs and HTML pitch matched the local files by SHA-256 on 6 October 2026. Source code remains in the private GitHub repository; no Ignyte submission receipt exists. Confirm current portal requirements after sign-in.
