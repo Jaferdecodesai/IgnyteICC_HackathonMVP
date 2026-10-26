@@ -23,6 +23,17 @@ class WorkflowTests(unittest.TestCase):
         reloaded=Engine(Path(self.temp.name)/'test.db')
         self.assertEqual(reloaded.state()['metrics'],{'published':1,'fan_actions':1})
         self.assertEqual(sum(x['type']=='approved' for x in reloaded.state()['events']),1)
+    def test_public_article_requires_current_approval_and_permission(self):
+        story=self.e.generate('leela','en')
+        self.assertIsNone(self.e.public_story(story['id']))
+        self.assertIsNone(self.e.public_story('not-a-story-id'))
+        self.e.approve(story['id'])
+        visible=self.e.public_story(story['id'])
+        self.assertEqual(visible['athlete']['name'],'Leela Shah')
+        self.assertNotIn('impressions',visible['athlete'])
+        self.assertNotIn('trace',visible['story'])
+        self.e.consent('leela',False)
+        self.assertIsNone(self.e.public_story(story['id']))
     def test_translated_facts_and_provenance(self):
         for lang in ('en','ar','hi'):
             s=self.e.generate('amina',lang)

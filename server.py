@@ -28,6 +28,9 @@ class Handler(SimpleHTTPRequestHandler):
             if p.path=='/api/state': return self.respond(engine.state())
             if p.path=='/api/rank': return self.respond(engine.rank(float(parse_qs(p.query).get('weight',['70'])[0])))
             if p.path=='/api/export': return self.respond(engine.state(),download=True)
+            if p.path.startswith('/api/public/story/'):
+                result=engine.public_story(p.path.removeprefix('/api/public/story/'))
+                return self.respond(result) if result else self.respond({'error':'Article unavailable'},404)
             if p.path.startswith('/api/'):return self.respond({'error':'Not found'},404)
             return super().do_GET()
         except (ValueError,WorkflowError) as e:return self.respond({'error':str(e)},400)

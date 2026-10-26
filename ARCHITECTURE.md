@@ -16,6 +16,8 @@ Permission → source record → language template
 
 No external dependencies at runtime. Static assets are bundled; generation is deterministic. SQLite transactions serialize permission checks with draft/approval mutations. Approval is idempotent. Revocation marks all of the athlete’s stories withdrawn, and renewed permission cannot silently reactivate them. Imports are validated completely before atomically replacing the demo dataset. The event trail persists but is not tamper-evident.
 
+The Fan view now renders a publication-shaped article with original illustrative art, scorecard figures, source disclosure and editorial/demo labels. In Python/SQLite mode, approved stories also have a standalone preview page. Its read endpoint returns only display facts and checks current permission on every request; drafts and withdrawn stories return 404. The server still binds loopback and has no public authentication, so this is not a production publishing service. `web/approved-media.json` can opt an athlete into a same-site image only when path, credit, alt text, licence reference and future expiry are present. The shipped manifest is empty. This client-side gate is a display safeguard, not legal verification or secure rights enforcement. See `LIVE_DATA_AND_MEDIA.md`.
+
 ## Contracts
 
 | Method / route | Request | Result |
@@ -29,6 +31,8 @@ No external dependencies at runtime. Static assets are bundled; generation is de
 | POST `/api/import` | athletes: array | replaced demo state |
 | POST `/api/reset` | empty object | synthetic starting state |
 | GET `/api/export` | none | downloadable state JSON |
+| GET `/api/public/story/{id}` | approved story ID | limited article data if permission remains active; otherwise 404 |
+| GET `/article.html?story={id}` | approved story ID | standalone preview in Python/SQLite mode only |
 
 Invalid JSON/values receive 400; cross-origin writes and non-loopback Host receive 403; non-JSON writes 415; empty/oversized writes 413. Runtime errors are not a production-grade observability system. Browser fetch has a 45-second timeout and visible errors. No paid inference calls means no inference charges; this does not imply zero hosting or staff costs.
 
@@ -40,7 +44,7 @@ The “20” wicket coefficient is a demonstrator assumption, not a calibrated v
 
 ## Data and safety
 
-- Fictional names and original generated field illustration; no ICC logos, footage, photos, proprietary datasets or biometric/medical data.
+- Fictional names and original field illustration; no ICC logos, footage, photos, proprietary datasets or biometric/medical data are shipped.
 - Imported names/body content are HTML-escaped; SQL data values are parameterized. There is no model prompt surface or model tool execution.
 - Loopback bind and Host/Origin checks reduce accidental remote use; no user authentication, role separation, encryption-at-rest, signed consent or legal rights management. Anyone with access to the same machine can change demo consent. Do not use for real athlete records.
 - Fan events are anonymous demo clicks, not distinct humans, verified engagement or retention. No third-party trackers.

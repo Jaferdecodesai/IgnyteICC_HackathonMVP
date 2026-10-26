@@ -78,6 +78,29 @@ class Engine:
             events = self.rows(db, 'events')
         return dict(self.rank(70,athletes), stories=stories, events=events, metrics={'published':sum(s['status']=='approved' for s in stories), 'fan_actions':sum(e['type']=='fan_action' for e in events)}, mode='demo', notice='Demonstration data only. Template-generated copy; no live model or public publishing.')
 
+    def public_story(self, story_id):
+        """Return only an approved, currently permitted story and its display facts."""
+        if not isinstance(story_id, str) or len(story_id) != 32 or any(c not in '0123456789abcdef' for c in story_id):
+            return None
+        with self.db() as db:
+            row = db.execute('SELECT payload FROM stories WHERE id=?', (story_id,)).fetchone()
+            if not row:
+                return None
+            story = json.loads(row[0])
+            if story['status'] != 'approved':
+                return None
+            athlete_row = db.execute('SELECT payload FROM athletes WHERE id=?', (story['athlete_id'],)).fetchone()
+            if not athlete_row:
+                return None
+            athlete = json.loads(athlete_row[0])
+            if not athlete['consent']:
+                return None
+            return {
+                'story': {key: story[key] for key in ('id', 'title', 'body', 'language', 'created_at', 'sources')},
+                'athlete': {key: athlete[key] for key in ('id', 'name', 'team', 'role', 'runs', 'balls', 'wickets', 'source')},
+                'notice': 'Fictional demonstration article. Not published by ICC.'
+            }
+
     def event(self, db, kind, **kwargs):
         event = dict(id=uuid.uuid4().hex, type=kind, timestamp=time.time(), **kwargs)
         db.execute('INSERT INTO events VALUES (?,?)',(event['id'],json.dumps(event)))

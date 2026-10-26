@@ -2,7 +2,7 @@
 
 An athlete-permission-led editorial desk that finds overlooked women’s-sport performances, assembles source-linked multilingual stories, requires editorial approval, and records demo fan intent.
 
-**Working competition prototype, deployed as a static browser demo at https://boundary.aqionlabs.com/web/?v=93da293c.** All starting athletes, teams, scores, impressions and permissions are fictional. English, Arabic and Hindi drafts use deterministic templates. No external network calls, API keys, ICC feeds, model inference, subscriptions or publishing services are used by the app.
+**Working competition prototype, deployed as a static browser demo at https://boundary.aqionlabs.com/web/.** All starting athletes, teams, scores, impressions and permissions are fictional. English, Arabic and Hindi drafts use deterministic templates. No ICC feeds, model inference, subscriptions or publishing services are used by the app. The Coverage desk links to ICC's official match centre; it does not copy its data.
 
 ## Run
 
@@ -21,7 +21,7 @@ For Hostinger, see `HOSTINGER_DEPLOYMENT.md`. Standard Web/Cloud hosting uses th
 
 1. Coverage desk: compare Amina’s 22.69% performance-proxy share with 4.37% exposure share. Move the weight slider; order changes. The proxy is illustrative, not validated fairness or talent measurement.
 2. Story studio: generate an English draft for Amina. Inspect source ID and match numbers. Create Arabic/Hindi variants. Arabic is right-to-left; fluent review is still needed.
-3. Approve a draft. Fan view shows only approved stories with active permission. Follow/learn/watch buttons record demo intent, not real subscriptions.
+3. Approve a draft. Fan view shows a publication-shaped article with original cricket artwork, source disclosure, and a performance summary, but it is still a browser preview. In Python/SQLite mode, approved stories also have a standalone preview URL that becomes unavailable on consent withdrawal. This is a loopback-only demonstration, not public fan delivery. Follow/learn/watch buttons record demo intent, not real subscriptions.
 4. Impact: inspect action counts and export JSON evidence. Repeated clicks are not unique fans or causal impact.
 5. Return to Amina in the studio and turn permission off. Previously approved stories disappear from Fan view. Restoring permission does not revive old drafts; generate a new one.
 
@@ -53,6 +53,7 @@ Each record requires `id`, `name`, `team`, `role` strings; `runs`, `balls`, `wic
 - `DEMO_SCRIPT.md`: text equivalent and narration.
 - `PORTAL_SUBMISSION_COPY.md`: paste-ready entry text with incomplete fields identified.
 - `ARCHITECTURE.md`: contracts, formula, limits and production path.
+- `LIVE_DATA_AND_MEDIA.md`: ICC website-rights boundary, authorised feed requirements, and photo-manifest workflow.
 - `RESEARCH_AND_PILOT.md`: sources, differentiation, proposed validation and business model.
 - `SUBMISSION_CHECKLIST.md`: remaining owner-only submission actions.
 - `COMPLETION_AUDIT.md`: requirement-by-requirement evidence and unresolved submission gates.
