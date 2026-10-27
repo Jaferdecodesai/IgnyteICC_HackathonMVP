@@ -3,5 +3,5 @@
 Options -Indexes
 RewriteEngine On
 RewriteRule ^$ - [L]
-RewriteRule ^(?:index\.html|web/?|web/(?:index\.html|app\.js|static-engine\.js|styles\.css|approved-media\.json|approved-media/[A-Za-z0-9_/-]+\.(?:jpg|jpeg|png|webp))|Boundary-(?:Demo\.mp4|Pitch\.(?:pdf|html)|Summary\.pdf)|\.well-known/.*)$ - [L]
+RewriteRule ^(?:index\.html|web/?|web/(?:index\.html|article\.html|app\.js|article\.js|static-engine\.js|styles\.css|source-review\.css|fictional-cricketer\.png|approved-media\.json|approved-media/[A-Za-z0-9_/-]+\.(?:jpg|jpeg|png|webp))|Boundary-(?:Demo\.mp4|Pitch\.(?:pdf|html)|Summary\.pdf)|\.well-known/.*)$ - [L]
 RewriteRule ^ - [F,L]

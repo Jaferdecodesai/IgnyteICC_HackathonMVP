@@ -19,11 +19,11 @@ For Hostinger, see `HOSTINGER_DEPLOYMENT.md`. Standard Web/Cloud hosting uses th
 
 ## Three-minute evaluation
 
-1. Coverage desk: compare Amina’s 22.69% performance-proxy share with 4.37% exposure share. Move the weight slider; order changes. The proxy is illustrative, not validated fairness or talent measurement.
-2. Story studio: generate an English draft for Amina. Inspect source ID and match numbers. Create Arabic/Hindi variants. Arabic is right-to-left; fluent review is still needed.
-3. Approve a draft. Fan view shows a publication-shaped article with original cricket artwork, source disclosure, and a performance summary, but it is still a browser preview. In Python/SQLite mode, approved stories also have a standalone preview URL that becomes unavailable on consent withdrawal. This is a loopback-only demonstration, not public fan delivery. Follow/learn/watch buttons record demo intent, not real subscriptions.
+1. Coverage desk: choose one of three fictional past matches, newest first. The athletes and story shortlist recalculate for that match. Open the performance-calculator explanation, then move the weight slider. The proxy is illustrative, not a validated fairness or talent measure.
+2. Story studio: generate a draft, inspect its scorecard source, and edit the headline, standfirst, byline, paragraphs, quote and image caption. You can attach one original supporting image in this browser. Arabic is right-to-left; fluent review is still needed.
+3. Fan view: select a draft or approved story and open its standalone, publication-shaped demo article with original fictional-cricketer artwork. An editor must approve a draft before demo fan actions are enabled. On static hosting, each visitor's stories and supporting images stay in that browser; a story URL will not show that browser's draft on another device. This is not public fan delivery or an ICC publication. Follow/learn/watch buttons record demo intent, not real subscriptions.
 4. Impact: inspect action counts and export JSON evidence. Repeated clicks are not unique fans or causal impact.
-5. Return to Amina in the studio and turn permission off. Previously approved stories disappear from Fan view. Restoring permission does not revive old drafts; generate a new one.
+5. Return to the athlete in Story studio and turn demo permission off. Previously approved stories disappear from Fan view. Restoring permission does not revive withdrawn drafts; generate a new one. See [DEMO_WORKFLOW.md](DEMO_WORKFLOW.md) for the full demo boundary.
 
 ## Test
 
